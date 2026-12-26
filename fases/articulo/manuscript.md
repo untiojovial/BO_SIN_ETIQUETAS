@@ -4,7 +4,7 @@ author: "Eduardo Pérez González"
 date: "Draft of 26 December 2026. Not submitted, not peer reviewed."
 lang: en
 abstract: |
-  A batch of evaluations can keep every response and still lose the link between responses and candidates. We ask what an optimizer should store about that link before the labels disappear. A recorder sees a uniformly random assignment of $m$ candidates to output slots and may store one of $L$ messages. It never sees the responses. Near a tie, the information about differences between candidates is a quadratic form. We determine its largest trace exactly for every $L$ when $m\le 6$, and for all but one interval of $L$ when $m=7$ or $8$. The best messages keep some candidates exactly and locate one more. With one bit per round, asking in turn whether each candidate fell in the first half of the slots gives the most information, on average, about the least informed contrast. We then test decisions in 51,200 simulated problems with four candidates and 24 rounds. Choosing the bit by its expected value lowers the final loss by 0.047 [0.040, 0.053] compared with that fixed rotation. Storing the full assignment in one round out of five uses the same number of bits and lowers it by 0.132 [0.125, 0.139]. The adaptive bit must also tell the recorder which question was chosen, and that costs more than the bit itself. The advantage of full labels disappears when 15 % of the stored bits are flipped. The 40-block test planned in advance missed its practical margin and a 400-block extension, also fixed in advance, met it. We know of no deployed system that imposes such a bit limit, so this is theory with simulations.
+  A batch of evaluations can keep every response and still lose the link between responses and candidates. We ask what an optimizer should store about that link before the labels disappear. A recorder sees a uniformly random assignment of $m$ candidates to output slots and may store one of $L$ messages. It never sees the responses. Near a tie, the information about differences between candidates is a quadratic form. We determine its largest trace exactly for every $L$ when $m\le 6$, and for all but one interval of $L$ when $m=7$ or $8$. The best messages keep some candidates exactly and locate one more. With one bit per round, asking in turn whether each candidate fell in the first half of the slots gives the most information, on average, about the least informed contrast. We then test decisions in 51,200 simulated problems with four candidates and 24 rounds. Choosing the bit by its expected value lowers the final loss by 0.047 [0.040, 0.053] compared with that fixed rotation. Storing the full assignment in one round out of five uses the same number of bits and lowers it by 0.132 [0.125, 0.139]. That advantage disappears when 15 % of the stored bits are flipped. The adaptive bit must also tell the recorder which question was chosen, and that costs more than the bit itself. The 40-block test planned in advance missed its practical margin and a 400-block extension, also fixed in advance, met it. We know of no deployed system that imposes such a bit limit, so this is theory with simulations.
 ---
 
 # 1. Introduction
@@ -30,7 +30,7 @@ If names can be stored, they should be stored. This paper studies what happens w
 
 **Isoperimetry.** Cosets of smaller symmetric groups and initial segments of the lexicographic order are the conjectured or proved minimizers of the edge boundary in the transposition graph [@ellis2017]. The same families are optimal here for a different functional, a sum of centroid energies over a partition. The upper bound we use is of the linear programming type of @delsarte1973.
 
-**Unknown group actions.** When a signal is seen through random group elements, the number of samples grows as a power of the noise fixed by the lowest invariant that separates two signals [@bandeira2023; @perry2017; @katsevich2020]. Changing the distribution of the group element can change that power [@abbe2017]. Appendix B relates the power to the rank of the batch menu.
+**Unknown group actions.** When a signal is seen through random group elements, the number of samples grows as a power of the noise fixed by the lowest invariant that separates two signals [@bandeira2023; @perry2017; @katsevich2023]. Changing the distribution of the group element can change that power [@abbe2017]. Appendix B relates the power to the rank of the batch menu.
 
 **Missing correspondence.** Regression without correspondence goes back at least to broken random samples [@goel1975] and now has algebraic [@liang2023] and Gaussian process versions [@kohjima2025]. These works infer from given data. They do not choose batches or messages.
 
@@ -141,7 +141,7 @@ With 24 bits and at least five rounds, dynamic programming gives 43/9 (four full
 
 *Proof.* With $t_b=T/3$ we need $t_b(4+5\lambda)\le 4+b\lambda$. This holds because $t_b\le1$ and $5t_b\le b$ in every column. $\square$
 
-So a single bit per round is not a cheap way to save bits. It is the right unit only when each round has a hard limit.
+So a single bit per round is not a cheap way to save bits. It is the right unit only when each round has a hard limit. The proposition covers messages written round by round. If many rounds are compressed jointly, the limit is the mutual information between message and placement. A numerical search then finds a randomized message worth 0.229 per bit, against 0.218 for the full label. We have not proved that it is the best one.
 
 # 5. Two bits with the same frequency
 
@@ -187,7 +187,7 @@ We call an improvement practical if the whole interval is below $-0.02$. The pro
 
 ## 6.3 Results
 
-**Primary contrast.** With 40 blocks the difference is −0.0413 with 95 % interval [−0.0660, −0.0173]. The upper limit is above $-0.02$, so **the original criterion was not met**. With 400 blocks it is −0.0466 with 95 % interval [−0.0535, −0.0396], which meets it. The error of identification falls by 0.032 [0.026, 0.038]. The two runs agree in size. They differ in precision.
+**Primary contrast.** With 40 blocks the difference is −0.0413 with 95 % interval [−0.0660, −0.0173]. The upper limit is above $-0.02$, so **the original criterion was not met**. With 400 blocks it is −0.0466 with 95 % interval [−0.0535, −0.0396], which meets it. The error of identification falls by 0.032 [0.026, 0.038]. The two runs agree in size. They differ in precision.
 
 **Other ways to spend 24 bits.** The full ranking is in Table 2.
 
@@ -218,7 +218,7 @@ All six secondary contrasts had the predicted sign, with Holm-adjusted $p$ below
 | 4 full + 16 symbols − 4 full + 4 bits | −0.0130 [−0.0169, −0.0090] |
 | adaptive budget − 4 full + 16 symbols | −0.0116 [−0.0177, −0.0055] |
 
-The adaptive bit beats the rotation, but every policy that saves its bits for complete labels beats the adaptive bit. With at most 24 message bits the joint code and the adaptive budget come first, and they are tied: −0.0018 with 95 % interval [−0.0077, 0.0040]. Occasional labels and the 16-symbol message are tied as well: −0.0008 with 95 % interval [−0.0064, 0.0049]. These two comparisons were not planned. Occasional labels beat the adaptive bit by 0.086 [0.079, 0.092], also outside the registered list. The ranking follows the local information of Section 4.3: 24/9 for the rotation, 40/9 for four labels and four bits, 43/9 with the 16-symbol message, 46/9 for the joint code.
+The adaptive bit beats the rotation, but every policy that saves its bits for complete labels beats the adaptive bit. With at most 24 message bits the joint code and the adaptive budget come first, and they are tied: −0.0018 with 95 % interval [−0.0077, 0.0040]. Occasional labels and the 16-symbol message are tied as well: −0.0008 with 95 % interval [−0.0064, 0.0049]. These two comparisons were not planned. Occasional labels beat the adaptive bit by 0.086 [0.079, 0.092], also outside the registered list. When the question does not depend on the data, the ranking follows the local information of Section 4.3: 24/9 for the rotation, 40/9 for four labels and four bits, 43/9 with the 16-symbol message, 46/9 for the joint code.
 
 **Cost of asking.** Choosing among ten questions takes 4 bits in fixed length, four times the message. If that link has the same price as storage, the adaptive bit loses to the rotation from a price of half a reading per bit (Figure 3b). In that accounting the adaptive bit uses 5 bits per round, exactly what a full label needs.
 
@@ -236,13 +236,13 @@ The adaptive bit beats the rotation, but every policy that saves its bits for co
 
 ## 6.4 Beyond the finite prior
 
-**GP prior.** Twelve points in the unit square, a Matérn 5/2 kernel, six allowed batches of four, 12 rounds and 320 random functions. The policy chooses batch and question together. Choosing the batch matters: −0.104 with 95 % interval [−0.177, −0.034] against random batches, both with a rotating bit. Choosing the question on top of the batch gives −0.057 with 95 % interval [−0.120, 0.009], which is **inconclusive**. Occasional full labels at the same cost give −0.081 with 95 % interval [−0.134, −0.031].
+**GP prior.** Twelve points in the unit square, a Matérn 5/2 kernel, six allowed batches of four, 12 rounds and 320 random functions. The policy chooses batch and question together. Choosing the batch matters: −0.104 with 95 % interval [−0.177, −0.034] against random batches, both with a rotating bit. Choosing the question on top of the batch gives −0.057 with 95 % interval [−0.120, 0.009], which is **inconclusive**. Occasional full labels at nearly the same cost give −0.081 with 95 % interval [−0.134, −0.031].
 
 **Frozen test functions.** On eight standard two-dimensional functions with 40 noise replicates each, the joint choice has lower mean loss than the best batch with a rotating bit in 4 of 8, and occasional labels in 6 of 8. On six-hump camel and Ackley the policy with no message was at least as good as the rotating bit. We draw no general conclusion from eight functions.
 
-**Approximation.** The GP runs use 32 particles, reduced with the resampling rule of @fearnhead2003. Against the exact mixture after three rounds with one bit (1,728 components), 32 particles change the posterior mean by 0.11 prior standard deviations at worst over candidates, on average, and pick the same candidate 82 % of the time. The exact value lost by that is 0.010. With 512 particles agreement is 98 %. Rank tests found no miscalibration in any of the eight cases (smallest $p$ 0.12). A decision over 60 options takes 16 ms with 32 particles and 249 ms with 512.
+**Approximation.** The GP runs use 32 particles, reduced with the resampling rule of @fearnhead2003. Against the exact mixture after three rounds with one bit (1,728 components), the largest error in the posterior mean over candidates averages 0.11 prior standard deviations with 32 particles, which pick the same candidate 82 % of the time. The exact value lost by that is 0.010. With 512 particles agreement is 98 %. Rank tests found no miscalibration in any of the eight cases (smallest $p$ 0.12). A decision over 60 options takes 16 ms with 32 particles and 249 ms with 512.
 
-**An exercise with stored planner results.** We took the public table of AxisForge, a robot grasp planner, with four search orders evaluated by its exact simulator on scanned objects. No physical trial is involved. Twenty product families fixed the noise scale. Sixty others formed ten disjoint groups, which are the independent units of a $t$ interval. In each round the four planners process one object and a second process shuffles their scores. The adaptive bit minus the rotation is −0.019 with 95 % interval [−0.097, 0.058] (**inconclusive**), and occasional labels minus the rotation −0.100 with 95 % interval [−0.188, −0.012]. Storing the names costs 5 bits per round. Recomputing one batch costs about 2.1 seconds. In this system the names should simply be stored.
+**An exercise with stored planner results.** We took a stored results table of AxisForge, a robot grasp planner, with four search orders evaluated by its exact simulator on scanned objects. No physical trial is involved. Twenty product families fixed the noise scale. Sixty others formed ten disjoint groups, which are the independent units of a $t$ interval. In each round the four planners process one object and a second process shuffles their scores. The adaptive bit minus the rotation is −0.019 with 95 % interval [−0.097, 0.058] (**inconclusive**), and occasional labels minus the rotation −0.100 with 95 % interval [−0.188, −0.012]. Storing the names costs 5 bits per round. Recomputing one batch costs about 2.1 seconds. In this system the names should simply be stored.
 
 # 7. Null results and limitations
 
@@ -259,7 +259,7 @@ The adaptive bit beats the rotation, but every policy that saves its bits for co
 
 # 8. Reproducibility and instructions for reviewers
 
-`bash fases/reproducir.sh` creates an environment, reruns the original checks, the independent audits, the component tests, every study and the figures, and rebuilds this document from the stored numbers. Every result quoted in the text is filled in from a results file, so text and data cannot drift apart. The simulations take a few minutes on four cores.
+`bash fases/reproducir.sh` creates an environment, reruns the original checks, the independent audits, the component tests, every study and the figures, and rebuilds this document from the stored numbers. Simulation results are filled in from the results files when this document is built. The exact constants of Sections 4 and 5 and the appendices are typed, and the build stops if any of them disagrees with the audit files. The simulations take a few minutes on four cores.
 
 Suggested order of attack:
 

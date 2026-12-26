@@ -8,14 +8,14 @@ lang: es
 
 **El problema.** Un optimizador evalúa varios candidatos a la vez. Conserva todas las respuestas, pero puede perder qué respuesta corresponde a cada candidato. Si solo cabe un mensaje corto sobre esa correspondencia, ¿qué conviene guardar?
 
-**Lo demostrado.** Un registrador ve en qué ranura cayó cada candidato, nunca los valores, y escribe uno de $L$ mensajes. Cerca del empate, la información sobre las diferencias tiene un máximo $T(L)$ que calculamos de forma exacta para cualquier $L$ con hasta seis candidatos, y salvo un tramo con siete u ocho. Los mejores mensajes fijan por completo algunos candidatos y sitúan uno más. Con cuatro candidatos, una etiqueta completa rinde más por bit que cualquier mensaje parcial. Si solo se admite un bit por ronda, preguntar por turnos en qué mitad cayó cada candidato es lo mejor en promedio para la diferencia peor conocida.
+**Lo demostrado.** Un registrador ve en qué ranura cayó cada candidato, nunca los valores, y escribe uno de $L$ mensajes. Cerca del empate, la información sobre las diferencias tiene un máximo $T(L)$ que calculamos de forma exacta para cualquier $L$ con hasta seis candidatos, y salvo un tramo con siete u ocho. Los mejores mensajes fijan por completo algunos candidatos y sitúan uno más. Con cuatro candidatos y mensajes escritos ronda a ronda, una etiqueta completa rinde más por bit que cualquier mensaje parcial. Si solo se admite un bit por ronda, preguntar por turnos en qué mitad cayó cada candidato es lo mejor en promedio para la diferencia peor conocida.
 
 **Lo medido.** 51.200 problemas simulados con cuatro candidatos, 24 rondas y protocolo fijado antes.
 
 - Elegir el bit según su valor esperado reduce la pérdida final en 0,047 [0,040; 0,053] frente a la rotación fija.
 - Guardar la correspondencia completa en una de cada cinco rondas usa los mismos bits y la reduce en 0,132 [0,125; 0,139].
 - Elegir el bit obliga además a comunicar la pregunta, que cuesta cuatro bits por cada bit guardado.
-- Con un 15 % de bits erróneos, las etiquetas completas pierden su ventaja frente a la rotación.
+- Con un 15 % de bits erróneos, esa segunda ventaja desaparece.
 
 **Lo que no salió.** El plan original de 40 bloques no alcanzó el margen práctico de 0,02 y la ampliación de 400 bloques sí. Con un proceso gaussiano y con una tabla de resultados simulados de AxisForge, la ventaja de elegir la pregunta no es concluyente.
 

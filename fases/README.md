@@ -12,7 +12,7 @@ bash fases/reproducir.sh
 ```
 
 Copia el repositorio a una carpeta limpia, instala el entorno, repite todo y compara cada número con el guardado.
-No modifica el repositorio. Tarda unos diez minutos con cuatro núcleos. `RAPIDO=1` omite las simulaciones.
+No modifica el repositorio. Tarda unos siete minutos con cuatro núcleos. `RAPIDO=1` omite las simulaciones y tarda un minuto.
 `AXISFORGE=/ruta/a/axisforge3d` añade las comprobaciones que leen ese repositorio en su commit `80013bc`. Necesita
 Python 3.12 y acceso a PyPI. El PDF solo se genera si hay Node con Playwright y Chromium; si no, queda el HTML.
 

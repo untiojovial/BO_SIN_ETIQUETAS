@@ -15,6 +15,8 @@ sistema real, así que no debe presentarse como solución práctica.
 - **Todos los teoremas del PDF (A a E).** Se recalcularon por vías distintas y no apareció ningún contraejemplo
   dentro de sus hipótesis. El teorema A falla si se quita la cobertura, las columnas distintas o el ganador único.
 - **Los 25 controles y los ocho JSON originales**, idénticos bit a bit.
+- **La reproducción completa en una carpeta limpia.** Repite auditorías, simulaciones, figuras y artículo, y todos los
+  resultados salen idénticos bit a bit salvo los tiempos medidos.
 - **496, 15, 1 055 839 y 21 lotes.** Las cuatro cifras son correctas. Las cotas inferiores 496 y 1 055 839 son
   holgadas y el texto del artículo lo dice.
 - **La ventaja de elegir el bit frente a la rotación**, con 400 bloques nuevos: −0,0466 [−0,0535, −0,0396].

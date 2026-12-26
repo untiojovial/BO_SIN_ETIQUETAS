@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
 # Reproduce todo en una carpeta limpia y lo compara con lo guardado. El repositorio no se modifica.
 #
-#   bash fases/reproducir.sh                       todo, unos diez minutos con cuatro núcleos
-#   RAPIDO=1 bash fases/reproducir.sh              sin repetir las simulaciones, unos dos minutos
+#   bash fases/reproducir.sh                       todo, unos siete minutos con cuatro núcleos
+#   RAPIDO=1 bash fases/reproducir.sh              sin repetir las simulaciones, un minuto
 #   AXISFORGE=/ruta/a/axisforge3d bash fases/...   añade las comprobaciones que leen ese repositorio
 #   bash fases/reproducir.sh CARPETA               elige la carpeta de trabajo (no debe existir)
 set -euo pipefail
