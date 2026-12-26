@@ -1,0 +1,107 @@
+{
+  "source": "https://github.com/untiojovial/AXISFORGE3D/blob/80013bcb260dbbb6e6b620f115a441e8cc020015/research/phase4/transfer/pilot10/summary.csv",
+  "blob": "048437bd401e14e049654119730d5c9f6065e2a1",
+  "means": {
+    "adaptive": 0.049800626760970884,
+    "contextual": 0.041726909256210844,
+    "equal": 0.0701540515240279,
+    "fa_adaptive": 0.029616332999070794,
+    "fa_no_evidence": 0.029616332999070794,
+    "fa_target": 0.045572919171051655,
+    "rgpe": 0.06925829063882634,
+    "target_local": 0.07786778919009181
+  },
+  "placements": 40320,
+  "designs": {
+    "repeat": {
+      "edges": [
+        [
+          0,
+          2,
+          4,
+          6
+        ],
+        [
+          1,
+          3,
+          5,
+          7
+        ],
+        [
+          0,
+          2,
+          4,
+          6
+        ],
+        [
+          1,
+          3,
+          5,
+          7
+        ],
+        [
+          0,
+          2,
+          4,
+          6
+        ],
+        [
+          1,
+          3,
+          5,
+          7
+        ]
+      ],
+      "rank": 2,
+      "separating": false,
+      "hit": 0.25,
+      "expected_gap": 0.022428113676580014,
+      "worst_one_lost": 0.25
+    },
+    "bits": {
+      "edges": [
+        [
+          0,
+          2,
+          4,
+          6
+        ],
+        [
+          1,
+          3,
+          5,
+          7
+        ],
+        [
+          0,
+          1,
+          4,
+          5
+        ],
+        [
+          2,
+          3,
+          6,
+          7
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          4,
+          5,
+          6,
+          7
+        ]
+      ],
+      "rank": 4,
+      "separating": true,
+      "hit": 1.0,
+      "expected_gap": 0.0,
+      "worst_one_lost": 1.0
+    }
+  }
+}

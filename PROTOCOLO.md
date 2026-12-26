@@ -1,0 +1,7 @@
+# Ampliación fijada tras el piloto y antes del segundo barrido
+
+El análisis de desarrollo usó la semilla 92612. La repetición usa 40 bloques de 128 casos y semillas de 721000 a 721039. Se conserva el modelo de 24 hipótesis, razón 0,5, cuatro candidatos y 24 rondas. Contraste principal KG menos rotación en pérdida final, media por bloque. Criterio propuesto de mejora práctica si el percentil 97,5 % del remuestreo por bloques está por debajo de −0,02. Se usarán 20.000 remuestreos con semilla 8119. Análisis secundario de un presupuesto acumulable de 24 bits. La regla agrupada guarda la asignación completa en las rondas 1, 6, 11 y 16 por cinco bits cada vez. Gasta un bit de rotación en las rondas 21 a 24 y nada en el resto. Comunicación de la regla preacordada sin coste. Se mantienen los otros controles. Este registro local no constituye un prerregistro público ni una validación independiente.
+
+## Extensión posterior a la comparación de presupuestos
+
+Tras observar que agrupar etiquetas reduce la pérdida en este ensayo se añadió un control exploratorio, pack16, que utiliza cuatro rondas completas y un mensaje final de 16 categorías. Se conservan las mismas trayectorias sin alterar los resultados anteriores. La selección pública de parejas del último mensaje usa una fuente aleatoria separada por bloque y trayectoria. Esta extensión se ideó después de revisar los contrastes, así que debe replicarse con casos nuevos.
