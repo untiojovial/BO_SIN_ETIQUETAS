@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Reproduce todo en una carpeta limpia y lo compara con lo guardado. El repositorio no se modifica.
 #
-#   bash fases/reproducir.sh                       todo, unos once minutos con cuatro núcleos
+#   bash fases/reproducir.sh                       todo, unos doce minutos con cuatro núcleos
 #   RAPIDO=1 bash fases/reproducir.sh              sin repetir las simulaciones, minuto y medio
 #   AXISFORGE=/ruta/a/axisforge3d bash fases/...   añade las comprobaciones que leen ese repositorio
 #   bash fases/reproducir.sh CARPETA               elige la carpeta de trabajo (no debe existir)
@@ -67,6 +67,7 @@ paso figuras $PY fases/articulo/figuras.py || fallo=1
 paso manuscrito $PY fases/articulo/construir.py || fallo=1
 tail -2 "$REG/manuscrito.log"
 git -C "$ORIGEN" rev-parse >/dev/null 2>&1 && GIT=(--git "$ORIGEN") || GIT=()
+[ -z "${RAPIDO:-}" ] && GIT+=(--rerun)                     # los milisegundos de una medida nueva no coinciden
 paso auditoria_final $PY fases/auditoria_final.py "${GIT[@]}" || fallo=1
 
 echo "Comparación con lo guardado:"

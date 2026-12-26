@@ -1,6 +1,6 @@
 """Last audit: documents against stored results, seeds, registered code, citations, links and a second analysis.
 
-    python -B fases/auditoria_final.py [--git REPOSITORY]
+    python -B fases/auditoria_final.py [--git REPOSITORY] [--rerun]
 
 Every decimal number in the reports must be rendered here from a results file or listed below with its source.
 The contrasts are recomputed from the raw blocks without analisis.py.
@@ -77,7 +77,7 @@ def fase5():
     return out
 
 
-def fase4():
+def fase4(rerun):
     out = []
     for g, label in (('un_bit', 'un bit'), ('sin_mensaje', 'sin mensaje')):
         for k in ('32', '128', '512'):
@@ -85,8 +85,8 @@ def fase4():
             out.append(f"| {label} | {k} | {n(v['mean_error'], 3)} | {n(v['kg_error'], 3)} | {n(100*v['same_choice'], 1)} % | "
                        f"{n(v['value_lost'], 4)} | {n(v['rank_p_value'], 2)} |")
     out.append(f"p mínimo {n(min(v['rank_p_value'] for g in ('un_bit', 'sin_mensaje') for v in C[g].values()), 2)}")
-    # Clock and memory are measured on one machine: the table is checked only against the stored file.
-    for k in ('32', '128', '512'):
+    # Milliseconds depend on the machine and the moment. After a rerun they cannot match the text.
+    for k in () if rerun else ('32', '128', '512'):
         out.append(f"| {k} | {1000*C['cost'][k]['seconds_per_decision']:.0f} ms |")
     return out+[f"{n(C['cost']['32']['peak_megabytes'], 1)} MB", f"{n(C['cost']['128']['peak_megabytes'], 1)} MB",
                 f"{n(C['cost']['32']['state_kilobytes'], 1)} kB"]
@@ -161,9 +161,9 @@ TYPED = {
 DECIMAL = re.compile(r'(?<![\d./])[−+]?\d+,\d+')
 
 
-def documents():
+def documents(rerun):
     second, bad = fase2()
-    rendered = {'fase5/RESULTADOS.md': fase5(), 'fase4/README.md': fase4(), 'fase1/AFIRMACIONES.md': fase1(), 'INFORME.md': informe(),
+    rendered = {'fase5/RESULTADOS.md': fase5(), 'fase4/README.md': fase4(rerun), 'fase1/AFIRMACIONES.md': fase1(), 'INFORME.md': informe(),
                 'fase2/REVISION_MATEMATICA.md': second+[n(v, 3) for v in _numbers(bad)]+[n(v, 2) for v in _numbers(H2['crossover'])],
                 'fase6/RESULTADOS.md': fase6(), 'fase6/CASO_REAL.md': []}
     for doc, strings in rendered.items():
@@ -283,8 +283,9 @@ def citations():
 if __name__ == '__main__':
     ap = argparse.ArgumentParser()
     ap.add_argument('--git', help='repository used to compare the registered code')
+    ap.add_argument('--rerun', action='store_true', help='the results were just regenerated: do not compare milliseconds')
     a = ap.parse_args()
-    documents()
+    documents(a.rerun)
     second_analysis()
     seeds()
     originals()

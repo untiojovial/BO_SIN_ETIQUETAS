@@ -22,6 +22,13 @@ corregido. Se encontraron dos defectos menores y ninguno altera una cifra del ar
 | Fuga de la verdad hacia la política | lectura de `lab.py`, `session.py`, `policy.py`, `motor.py`, `transferencia.py`, `axisforge_tabla.py` y `anuncios.py` | ninguna: las decisiones usan el posterior y sorteos públicos |
 | Tramo abierto de la ley, m = 7 y k = 5 | búsqueda de contraejemplos (`fase2/i_tramo_abierto.py`) | 60 arranques, ninguno supera el límite |
 
+## Reproducción completa
+
+Se repitió todo en una carpeta limpia, con AxisForge, desde el commit `4fb3aab`: 36 archivos de resultados idénticos bit a bit salvo
+los tiempos medidos, y el mismo texto del artículo. Tardó 11 minutos y medio. En esa ejecución falló un solo paso, la propia auditoría: exigía que los
+milisegundos por decisión fueran los mismos que en la medida guardada. Se corrigió (`--rerun`) y se repitió ese paso sobre los
+resultados recién generados, sin fallos.
+
 ## Defectos encontrados
 
 1. **Etiqueta equivocada en un resumen (corregido).** La función que pone nombre a los contrastes solo distinguía mejoras. En la

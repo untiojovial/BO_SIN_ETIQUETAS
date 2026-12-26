@@ -314,7 +314,7 @@ Nine exploratory settings used 16 to 40 blocks each. Turns had a lower loss than
 
 # 9. Reproducibility and instructions for reviewers
 
-`bash fases/reproducir.sh` creates an environment, reruns the original checks, the independent audits, the component tests, every study and the figures, and rebuilds this document from the stored numbers. Simulation results are filled in from the results files when this document is built. The exact constants of Sections 4, 5 and 7 and the appendices are typed, and the build stops if any of them disagrees with the audit files. The simulations take about ten minutes on four cores.
+`bash fases/reproducir.sh` creates an environment, reruns the original checks, the independent audits, the component tests, every study and the figures, and rebuilds this document from the stored numbers. Simulation results are filled in from the results files when this document is built. The exact constants of Sections 4, 5 and 7 and the appendices are typed, and the build stops if any of them disagrees with the audit files. The whole run takes about twelve minutes on four cores.
 
 Suggested order of attack:
 
