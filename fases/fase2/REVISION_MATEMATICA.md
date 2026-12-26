@@ -178,6 +178,12 @@ ronda.
 Si los bits solo tienen un coste aditivo, conviene guardar rondas enteras. El bit por ronda solo se justifica con un
 límite rígido en cada ronda.
 
+**Matiz.** Lo anterior vale para mensajes que son una partición de las permutaciones. Si se codifican muchas rondas
+juntas, el límite pasa a ser la información mutua por ronda y se admiten mensajes aleatorios. Una búsqueda numérica
+con 24 arranques encuentra uno que rinde 0,229 por bit con cuatro candidatos, frente a 0,218 de la etiqueta completa
+(1/log₂ 24): un 5 % más. En ese mensaje una permutación concentra el 80 % de la probabilidad. Es un límite para bloques
+muy largos y no está certificado como máximo.
+
 ## H. Indicador de fiabilidad (`h_fiabilidad.py`)
 
 **Identidad exacta.** Con q = Pr(orden correcto | R) la diferencia de densidades es (1−q)·anónima + q·etiquetada. La

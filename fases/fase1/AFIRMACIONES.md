@@ -48,9 +48,9 @@ lugar de 3.12.16, con las mismas versiones de NumPy, SciPy y mpmath.
 | # | Afirmación (página) | Hipótesis | Demostración | Apoyo | Clase | Tras la auditoría |
 |---|---|---|---|---|---|---|
 | 21 | KG 0,428 frente a rotación 0,469, intervalo [−0,109, 0,029] (24) | 24 perfiles, 512 historias | — | `bit_bo.json` | PI | Reproducido |
-| 22 | KG menos rotación: −0,0344 [−0,0553, −0,0142]; no cumple el margen (28) | 40 bloques | — | `blocks.json` | PI | Reproducido. Réplica con semillas nuevas en la fase 5 |
-| 23 | Agrupar etiquetas gana a KG: 0,345 frente a 0,433 (28) | igual | — | `blocks.json` | PI, secundario | Réplica en la fase 5 |
-| 24 | El mensaje de 16 categorías mejora 0,0096 [−0,0208, 0,0016] (28) | igual | — | `blocks.json` | PI añadido después | Réplica con contraste fijado antes en la fase 5 |
+| 22 | KG menos rotación: −0,0344 [−0,0553, −0,0142]; no cumple el margen (28) | 40 bloques | — | `blocks.json` | PI | Reproducido. Con semillas nuevas, 40 bloques dan −0,0413 [−0,0660, −0,0173] y **tampoco cumplen**. 400 bloques dan −0,0466 [−0,0535, −0,0396] y sí |
+| 23 | Agrupar etiquetas gana a KG: 0,345 frente a 0,433 (28) | igual | — | `blocks.json` | PI, secundario | Confirmado con contraste previo: KG − ráfaga = +0,0718 [0,0656, 0,0781] |
+| 24 | El mensaje de 16 categorías mejora 0,0096 [−0,0208, 0,0016] (28) | igual | — | `blocks.json` | PI añadido después | Confirmado con contraste previo: −0,0130 [−0,0169, −0,0090]. Es real y menor que el margen de 0,02 |
 | 25 | Ley con indicador de fiabilidad: T★ de orden log(1/η)/(δ^(2d)+κδ²) (29) | clase compacta, brecha fija, indicador bien calibrado | esbozo en p. 29 | `h_fiabilidad.py` | PR → CE en las expansiones | La distancia χ² es exactamente (1−κ)·anónima + κ·etiquetada. Los cruces predichos se observan. No se traslada a un GP sin brecha |
 | 26 | Ningún trabajo previo contiene la ley por tramos (3, 25, 30) | — | — | `../fase3/PRECEDENTES.md` | AB | Hay piezas conocidas de peso. No se reclama prioridad |
 
@@ -58,3 +58,13 @@ lugar de 3.12.16, con las mismas versiones de NumPy, SciPy y mpmath.
 `src/gaussian.py::choose` elige incumbente con `argmax`. Al recalcular las historias de una en una en vez de
 384 a la vez, 14 cambian de incumbente y 3 de acción. La pérdida media pasa de 0,12916 a 0,12926. No altera
 ninguna conclusión, pero las acciones individuales del JSON dependen de cómo se vectoriza el cálculo.
+
+## Afirmaciones nuevas de estas fases
+
+| # | Afirmación | Hipótesis | Demostración | Apoyo | Clase |
+|---|---|---|---|---|---|
+| 27 | T(L) exacta para todo L si m ≤ 6, y salvo el tramo k = 5 si m = 7 u 8 | renombrado público, traza local | certificados racionales, `../articulo/manuscript.md` §4.2 | `e_tramos.py` | CE |
+| 28 | Para m = 4 la etiqueta completa da más información local por unidad de coste que cualquier mensaje de la tabla, a cualquier precio por bit | coste aditivo | §4.3 | `g_presupuesto.py` | CE |
+| 29 | A igual número de bits, etiquetas ocasionales ganan a KG por 0,086 [0,079, 0,092] | cuatro candidatos, 24 perfiles, δ = 0,5 | — | `../fase5/resultados/ampliacion.json` | PI, exploratorio |
+| 30 | Con un 15 % de bits erróneos esa ventaja sobre la rotación desaparece | igual | — | `error_15_*.json` | PI, exploratorio |
+| 31 | La cota de tipo Delsarte no basta en más tramos para m de 9 a 11 | — | programas lineales sin certificar | — | AB |

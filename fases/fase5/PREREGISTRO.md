@@ -111,4 +111,8 @@ con un límite rígido por ronda.
 
 Toda modificación posterior al commit de este archivo se anota aquí con su motivo.
 
-Ninguna por ahora.
+Ninguna en población, semillas, políticas, contrastes, margen ni análisis.
+
+Añadido después de ver los resultados, y por tanto exploratorio: las comparaciones entre políticas que quedaron
+cerca (conjunta con presupuesto, ocasional con pack16) y ocasional con KG. Están en
+`../articulo/figuras/datos.json`, clave `exploratory`, y el artículo las señala como no previstas.
