@@ -1,0 +1,63 @@
+{
+ "variance_lemma": "exact for m = 2..6",
+ "random_channels": {
+  "channels": 72,
+  "largest_fraction_of_bound": 0.8
+ },
+ "rotation": [
+  {
+   "m": 2,
+   "L": 2,
+   "average": "1",
+   "smallest_eigenvalue_after_each_round": [
+    1.0,
+    2.0
+   ]
+  },
+  {
+   "m": 3,
+   "L": 2,
+   "average": "1/4",
+   "smallest_eigenvalue_after_each_round": [
+    0.0,
+    0.25,
+    0.75
+   ]
+  },
+  {
+   "m": 4,
+   "L": 2,
+   "average": "1/9",
+   "smallest_eigenvalue_after_each_round": [
+    -0.0,
+    0.0,
+    0.111111111111,
+    0.444444444444
+   ]
+  },
+  {
+   "m": 5,
+   "L": 2,
+   "average": "1/16",
+   "smallest_eigenvalue_after_each_round": [
+    -0.0,
+    -0.0,
+    0.0,
+    0.0625,
+    0.3125
+   ]
+  }
+ ],
+ "kl_expansion": {
+  "ratio_to_quadratic_term": {
+   "0.2": 1.0103965126793883,
+   "0.1": 1.002657792144339,
+   "0.05": 1.0006682508309495
+  }
+ },
+ "leaking_recorder": {
+  "bound_for_blind_recorder": 0.5,
+  "trace_when_values_are_read": 0.7067483357831721
+ },
+ "seconds": 1.06
+}

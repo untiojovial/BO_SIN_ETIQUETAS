@@ -1,0 +1,30 @@
+test_16_symbol_likelihood (__main__.AllocationChecks.test_16_symbol_likelihood) ... ok
+test_exact_traces (__main__.AllocationChecks.test_exact_traces) ... ok
+test_known_budget (__main__.AllocationChecks.test_known_budget) ... ok
+test_other_derivation (__main__.AllocationChecks.test_other_derivation) ... ok
+test_archive_menu (__main__.DesignChecks.test_archive_menu) ... ok
+test_binary_bound (__main__.DesignChecks.test_binary_bound) ... ok
+test_decision_not_recovery (__main__.DesignChecks.test_decision_not_recovery) ... ok
+test_exact_families (__main__.DesignChecks.test_exact_families) ... ok
+test_lost_identity (__main__.DesignChecks.test_lost_identity) ... ok
+test_no_mixed_pair_signal (__main__.DesignChecks.test_no_mixed_pair_signal) ... ok
+test_norm (__main__.DesignChecks.test_norm) ... ok
+test_pair_path (__main__.DesignChecks.test_pair_path) ... ok
+test_all_orientations (__main__.GaussianChecks.test_all_orientations) ... ok
+test_choose (__main__.GaussianChecks.test_choose) ... ok
+test_first_step (__main__.GaussianChecks.test_first_step) ... ok
+test_labels (__main__.GaussianChecks.test_labels) ... ok
+test_lookahead (__main__.GaussianChecks.test_lookahead) ... ok
+test_sum_direct (__main__.GaussianChecks.test_sum_direct) ... ok
+test_symmetry (__main__.GaussianChecks.test_symmetry) ... ok
+test_brute_likelihood (__main__.MessageChecks.test_brute_likelihood) ... ok
+test_determinants (__main__.MessageChecks.test_determinants) ... ok
+test_directed_bit (__main__.MessageChecks.test_directed_bit) ... ok
+test_exact_bounds (__main__.MessageChecks.test_exact_bounds) ... ok
+test_kg_nonnegative (__main__.MessageChecks.test_kg_nonnegative) ... ok
+test_pointer_and_bounds (__main__.MessageChecks.test_pointer_and_bounds) ... ok
+
+----------------------------------------------------------------------
+Ran 25 tests in 0.612s
+
+OK

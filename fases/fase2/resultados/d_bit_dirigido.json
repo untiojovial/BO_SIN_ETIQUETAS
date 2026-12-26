@@ -1,0 +1,94 @@
+{
+ "all_bits": [
+  {
+   "m": 3,
+   "rules": 62,
+   "best": "8/9"
+  },
+  {
+   "m": 4,
+   "rules": 4094,
+   "best": "5/9"
+  }
+ ],
+ "staircases": [
+  {
+   "m": 3,
+   "staircases": 5,
+   "best": "8/9",
+   "best_unbalanced": "3/4",
+   "ratio": 0.84375
+  },
+  {
+   "m": 4,
+   "staircases": 14,
+   "best": "5/9",
+   "best_unbalanced": "18/35",
+   "ratio": 0.9257142857142857
+  },
+  {
+   "m": 5,
+   "staircases": 42,
+   "best": "2/5",
+   "best_unbalanced": "38/99",
+   "ratio": 0.9595959595959596
+  },
+  {
+   "m": 6,
+   "staircases": 132,
+   "best": "14/45",
+   "best_unbalanced": "17/56",
+   "ratio": 0.9757653061224489
+  },
+  {
+   "m": 7,
+   "staircases": 429,
+   "best": "16/63",
+   "best_unbalanced": "1/4",
+   "ratio": 0.984375
+  },
+  {
+   "m": 8,
+   "staircases": 1430,
+   "best": "3/14",
+   "best_unbalanced": "166/783",
+   "ratio": 0.9893571732652192
+  },
+  {
+   "m": 9,
+   "staircases": 4862,
+   "best": "5/27",
+   "best_unbalanced": "34/185",
+   "ratio": 0.9924324324324324
+  },
+  {
+   "m": 10,
+   "staircases": 16796,
+   "best": "22/135",
+   "best_unbalanced": "41/253",
+   "ratio": 0.9944304707150557
+  },
+  {
+   "m": 11,
+   "staircases": 58786,
+   "best": "8/55",
+   "best_unbalanced": "73/504",
+   "ratio": 0.9957837301587301
+  },
+  {
+   "m": 12,
+   "staircases": 208012,
+   "best": "13/99",
+   "best_unbalanced": "114/871",
+   "ratio": 0.9967323147575731
+  }
+ ],
+ "half_split_ratio": {
+  "4": 0.9,
+  "8": 0.9333333333333333,
+  "16": 0.9625668449197861,
+  "64": 0.9898527004909984,
+  "256": 0.9974127569417565
+ },
+ "seconds": 2.95
+}
