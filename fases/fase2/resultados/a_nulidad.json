@@ -1,0 +1,181 @@
+{
+ "random_attack": {
+  "admissible": 8119,
+  "counts": {
+   "r=0,d=1": 6451,
+   "r=1,d=1": 559,
+   "r=1,d=3": 315,
+   "r=2,d=1": 112,
+   "r=2,d=3": 651,
+   "r=3,d=1": 11,
+   "r=3,d=3": 18,
+   "r=4,d=3": 2
+  }
+ },
+ "polygons": {
+  "1": "3/2",
+  "2": "5/8",
+  "3": "7/32",
+  "4": "9/128",
+  "5": "11/512",
+  "6": "13/2048",
+  "7": "15/8192",
+  "8": "17/32768"
+ },
+ "smallest_degree_three": {
+  "3": {
+   "kernel_lines": 6,
+   "degree_three": 0
+  },
+  "4": {
+   "kernel_lines": 45,
+   "degree_three": 0
+  },
+  "5": {
+   "kernel_lines": 625,
+   "degree_three": 220,
+   "example": {
+    "x": [
+     1,
+     -2,
+     1,
+     1,
+     2
+    ],
+    "y": [
+     -1,
+     2,
+     -1,
+     -1,
+     -2
+    ],
+    "menu": [
+     [
+      1,
+      4
+     ],
+     [
+      0,
+      1,
+      2
+     ],
+     [
+      0,
+      1,
+      3
+     ],
+     [
+      1,
+      2,
+      3
+     ]
+    ]
+   }
+  }
+ },
+ "broken_hypotheses": {
+  "duplicate_columns": {
+   "menu": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     1,
+     2
+    ]
+   ],
+   "x": [
+    3,
+    1,
+    0
+   ],
+   "y": [
+    1,
+    3,
+    0
+   ],
+   "degree": "inf",
+   "lesson": "arms 0 and 1 always travel together"
+  },
+  "uncovered_arm": {
+   "menu": [
+    [
+     0,
+     1
+    ]
+   ],
+   "x": [
+    1,
+    0,
+    5
+   ],
+   "y": [
+    1,
+    0,
+    -5
+   ],
+   "degree": "inf",
+   "lesson": "arm 2 is never measured"
+  },
+  "tied_winners": {
+   "menu": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "x": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "y": [
+    0,
+    1,
+    1,
+    0
+   ],
+   "degree": "inf",
+   "lesson": "columns are distinct and cover, yet the winner sets {0,3} and {1,2} are disjoint"
+  },
+  "repeated_arm": {
+   "menu": [
+    [
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "x": [
+    3,
+    1
+   ],
+   "y": [
+    1,
+    3
+   ],
+   "degree": 1,
+   "lesson": "repeating an arm inside a batch is a different menu: columns (2,1) and (1,1) now differ"
+  }
+ },
+ "seconds": 3.33
+}

@@ -1,0 +1,10 @@
+mode: local kernel + stored aggregates
+max component error 8.881784197001252e-16
+design OK
+two OK
+metadata OK
+bit_bo OK
+replay OK
+pilot OK
+budget OK
+blocks OK

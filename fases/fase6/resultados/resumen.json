@@ -1,0 +1,1298 @@
+{
+ "cv_0.15": {
+  "config": {
+   "K": 11,
+   "rounds": 22,
+   "volume": 550.0,
+   "cv": 0.15,
+   "lag": 0.0,
+   "aware": true,
+   "demand": 0.0,
+   "histories": 32,
+   "sweeps": [
+    80,
+    220
+   ],
+   "linear": false,
+   "policies": [
+    "fijos",
+    "grupos_rotan",
+    "grupos_adaptan",
+    "solo_k",
+    "sueltos_rotan",
+    "sueltos_adaptan",
+    "cuatro_cifras"
+   ],
+   "seeds": [
+    981000,
+    16
+   ],
+   "ads": 121
+  },
+  "blocks": 16,
+  "table": {
+   "fijos": {
+    "loss": 0.2622125692792303,
+    "interval": [
+     0.254399469188467,
+     0.27132582971130736
+    ],
+    "hit": 0.0234375
+   },
+   "grupos_rotan": {
+    "loss": 0.1813481718950236,
+    "interval": [
+     0.1724641269665525,
+     0.19085390251431186
+    ],
+    "hit": 0.083984375
+   },
+   "grupos_adaptan": {
+    "loss": 0.12979999631621214,
+    "interval": [
+     0.12081498723407777,
+     0.13861346740425687
+    ],
+    "hit": 0.140625
+   },
+   "solo_k": {
+    "loss": 0.12135379910339558,
+    "interval": [
+     0.11401005704227746,
+     0.12884547373311075
+    ],
+    "hit": 0.107421875
+   },
+   "sueltos_rotan": {
+    "loss": 0.05103168034552236,
+    "interval": [
+     0.04525732063322713,
+     0.05623806851530579
+    ],
+    "hit": 0.3984375
+   },
+   "sueltos_adaptan": {
+    "loss": 0.021128498608872955,
+    "interval": [
+     0.01864978797456545,
+     0.023682005242586117
+    ],
+    "hit": 0.58984375
+   },
+   "cuatro_cifras": {
+    "loss": 0.04655991318412251,
+    "interval": [
+     0.041060789383907226,
+     0.05214147276443716
+    ],
+    "hit": 0.41796875
+   }
+  },
+  "contrasts": {
+   "sueltos_rotan - grupos_rotan": {
+    "diff": -0.13031649154950126,
+    "se": 0.00613740351607526,
+    "interval": [
+     -0.14198362651187882,
+     -0.11861553934760156
+    ],
+    "blocks": 16,
+    "p": 1.3236717866018058e-12,
+    "verdict": "mejora pr\u00e1ctica"
+   },
+   "grupos_rotan - fijos": {
+    "diff": -0.08086439738420671,
+    "se": 0.005715957178565235,
+    "interval": [
+     -0.09153224514307906,
+     -0.07017093994349262
+    ],
+    "blocks": 16,
+    "p": 4.422971570596064e-10,
+    "verdict": "mejora pr\u00e1ctica"
+   },
+   "sueltos_adaptan - sueltos_rotan": {
+    "diff": -0.029903181736649406,
+    "se": 0.00313991965986905,
+    "interval": [
+     -0.03529513064189809,
+     -0.023327423389225794
+    ],
+    "blocks": 16,
+    "p": 9.461088839644327e-08,
+    "verdict": "mejora pr\u00e1ctica"
+   },
+   "sueltos_rotan - cuatro_cifras": {
+    "diff": 0.004471767161399853,
+    "se": 0.0025879024679320286,
+    "interval": [
+     -0.0005236682366614918,
+     0.009237849286712292
+    ],
+    "blocks": 16,
+    "p": 0.10452159169318331,
+    "verdict": "equivalentes dentro del margen"
+   },
+   "grupos_adaptan - grupos_rotan": {
+    "diff": -0.05154817557881147,
+    "se": 0.007866310311156343,
+    "interval": [
+     -0.06700633513023732,
+     -0.03700639770101061
+    ],
+    "blocks": 16,
+    "p": 9.149257778617992e-06,
+    "verdict": "mejora pr\u00e1ctica"
+   },
+   "grupos_rotan - cuatro_cifras": {
+    "diff": 0.1347882587109011,
+    "se": 0.005914811155477614,
+    "interval": [
+     0.12369879625199699,
+     0.14614422557859105
+    ],
+    "blocks": 16,
+    "p": 4.724718248116368e-13,
+    "verdict": "empeora en la pr\u00e1ctica"
+   }
+  }
+ },
+ "cv_0.6": {
+  "config": {
+   "K": 11,
+   "rounds": 22,
+   "volume": 550.0,
+   "cv": 0.6,
+   "lag": 0.0,
+   "aware": true,
+   "demand": 0.0,
+   "histories": 32,
+   "sweeps": [
+    80,
+    220
+   ],
+   "linear": false,
+   "policies": [
+    "fijos",
+    "grupos_rotan",
+    "grupos_adaptan",
+    "solo_k",
+    "sueltos_rotan",
+    "sueltos_adaptan",
+    "cuatro_cifras"
+   ],
+   "seeds": [
+    982000,
+    16
+   ],
+   "ads": 121
+  },
+  "blocks": 16,
+  "table": {
+   "fijos": {
+    "loss": 0.592660204323621,
+    "interval": [
+     0.5726532168999774,
+     0.6117368576188846
+    ],
+    "hit": 0.025390625
+   },
+   "grupos_rotan": {
+    "loss": 0.05188075759155448,
+    "interval": [
+     0.04579200873174961,
+     0.05913446157533835
+    ],
+    "hit": 0.5859375
+   },
+   "grupos_adaptan": {
+    "loss": 0.033384443624537075,
+    "interval": [
+     0.028620610635448598,
+     0.037972533089883784
+    ],
+    "hit": 0.689453125
+   },
+   "solo_k": {
+    "loss": 0.30811739750915734,
+    "interval": [
+     0.29135728359266405,
+     0.32553131058379026
+    ],
+    "hit": 0.12890625
+   },
+   "sueltos_rotan": {
+    "loss": 0.0111096939831592,
+    "interval": [
+     0.008696387430831924,
+     0.013562752484446572
+    ],
+    "hit": 0.8046875
+   },
+   "sueltos_adaptan": {
+    "loss": 0.018286306572743695,
+    "interval": [
+     0.014289926506898374,
+     0.022408669221821453
+    ],
+    "hit": 0.794921875
+   },
+   "cuatro_cifras": {
+    "loss": 0.010755046064419915,
+    "interval": [
+     0.00881625271578734,
+     0.012622944114014344
+    ],
+    "hit": 0.779296875
+   }
+  },
+  "contrasts": {
+   "sueltos_rotan - grupos_rotan": {
+    "diff": -0.040771063608395275,
+    "se": 0.0042050866898926354,
+    "interval": [
+     -0.049300473353103294,
+     -0.033385351000381695
+    ],
+    "blocks": 16,
+    "p": 7.492535167584414e-08,
+    "verdict": "mejora pr\u00e1ctica"
+   },
+   "grupos_rotan - fijos": {
+    "diff": -0.5407794467320666,
+    "se": 0.011338886175413516,
+    "interval": [
+     -0.5615983079977878,
+     -0.5190956858279425
+    ],
+    "blocks": 16,
+    "p": 8.520176547041491e-18,
+    "verdict": "mejora pr\u00e1ctica"
+   },
+   "sueltos_adaptan - sueltos_rotan": {
+    "diff": 0.007176612589584495,
+    "se": 0.002739530776283699,
+    "interval": [
+     0.0021596852036072887,
+     0.012438458347635645
+    ],
+    "blocks": 16,
+    "p": 0.019327395464863263,
+    "verdict": "equivalentes dentro del margen"
+   },
+   "sueltos_rotan - cuatro_cifras": {
+    "diff": 0.000354647918739285,
+    "se": 0.0019958242169016796,
+    "interval": [
+     -0.0033849369822623863,
+     0.004099520784613655
+    ],
+    "blocks": 16,
+    "p": 0.8613399351543143,
+    "verdict": "equivalentes dentro del margen"
+   },
+   "grupos_adaptan - grupos_rotan": {
+    "diff": -0.018496313967017404,
+    "se": 0.004827010344177668,
+    "interval": [
+     -0.028302796205817254,
+     -0.009949691066402956
+    ],
+    "blocks": 16,
+    "p": 0.0016334145504971523,
+    "verdict": "diferencia estad\u00edstica sin alcanzar el margen"
+   },
+   "grupos_rotan - cuatro_cifras": {
+    "diff": 0.04112571152713457,
+    "se": 0.003376314842788925,
+    "interval": [
+     0.03511954734589482,
+     0.04786536757850542
+    ],
+    "blocks": 16,
+    "p": 3.523318543389034e-09,
+    "verdict": "empeora en la pr\u00e1ctica"
+   }
+  }
+ },
+ "cv_1": {
+  "config": {
+   "K": 11,
+   "rounds": 22,
+   "volume": 550.0,
+   "cv": 1.0,
+   "lag": 0.0,
+   "aware": true,
+   "demand": 0.0,
+   "histories": 32,
+   "sweeps": [
+    80,
+    220
+   ],
+   "linear": false,
+   "policies": [
+    "fijos",
+    "grupos_rotan",
+    "grupos_adaptan",
+    "solo_k",
+    "sueltos_rotan",
+    "sueltos_adaptan",
+    "cuatro_cifras"
+   ],
+   "seeds": [
+    983000,
+    16
+   ],
+   "ads": 121
+  },
+  "blocks": 16,
+  "table": {
+   "fijos": {
+    "loss": 0.7009861213146543,
+    "interval": [
+     0.6790190911212274,
+     0.7232971711474931
+    ],
+    "hit": 0.048828125
+   },
+   "grupos_rotan": {
+    "loss": 0.017561156371256985,
+    "interval": [
+     0.013963473569586726,
+     0.02127409055943452
+    ],
+    "hit": 0.783203125
+   },
+   "grupos_adaptan": {
+    "loss": 0.04825045539889785,
+    "interval": [
+     0.03793290791469212,
+     0.05977370491425015
+    ],
+    "hit": 0.763671875
+   },
+   "solo_k": {
+    "loss": 0.42247903988737273,
+    "interval": [
+     0.405203274905424,
+     0.44135007451544056
+    ],
+    "hit": 0.08984375
+   },
+   "sueltos_rotan": {
+    "loss": 0.004476079531691504,
+    "interval": [
+     0.0034353214443565805,
+     0.0055303669124555695
+    ],
+    "hit": 0.876953125
+   },
+   "sueltos_adaptan": {
+    "loss": 0.016117236360479705,
+    "interval": [
+     0.010104289111696942,
+     0.02297423911809777
+    ],
+    "hit": 0.87890625
+   },
+   "cuatro_cifras": {
+    "loss": 0.00425798115026134,
+    "interval": [
+     0.0030416064305533383,
+     0.0055517064907077305
+    ],
+    "hit": 0.908203125
+   }
+  },
+  "contrasts": {
+   "sueltos_rotan - grupos_rotan": {
+    "diff": -0.013085076839565477,
+    "se": 0.002094598087123719,
+    "interval": [
+     -0.017131516662180275,
+     -0.009167580079172177
+    ],
+    "blocks": 16,
+    "p": 1.5634813478125342e-05,
+    "verdict": "equivalentes dentro del margen"
+   },
+   "grupos_rotan - fijos": {
+    "diff": -0.6834249649433974,
+    "se": 0.012543466319522424,
+    "interval": [
+     -0.7074075204844777,
+     -0.6597917792239083
+    ],
+    "blocks": 16,
+    "p": 1.1689483137019074e-18,
+    "verdict": "mejora pr\u00e1ctica"
+   },
+   "sueltos_adaptan - sueltos_rotan": {
+    "diff": 0.0116411568287882,
+    "se": 0.0033344785648996055,
+    "interval": [
+     0.005769995463120019,
+     0.01825003547954413
+    ],
+    "blocks": 16,
+    "p": 0.0032826220834840866,
+    "verdict": "equivalentes dentro del margen"
+   },
+   "sueltos_rotan - cuatro_cifras": {
+    "diff": 0.00021809838143016448,
+    "se": 0.0007096248288284975,
+    "interval": [
+     -0.001138234236343334,
+     0.001539574782979768
+    ],
+    "blocks": 16,
+    "p": 0.7628079917124919,
+    "verdict": "equivalentes dentro del margen"
+   },
+   "grupos_adaptan - grupos_rotan": {
+    "diff": 0.030689299027640865,
+    "se": 0.006721006145273685,
+    "interval": [
+     0.018304693150159614,
+     0.043952039976264776
+    ],
+    "blocks": 16,
+    "p": 0.0003710741491993106,
+    "verdict": "diferencia estad\u00edstica sin alcanzar el margen"
+   },
+   "grupos_rotan - cuatro_cifras": {
+    "diff": 0.013303175220995642,
+    "se": 0.002098429971713853,
+    "interval": [
+     0.009327388574763267,
+     0.0173600362062702
+    ],
+    "blocks": 16,
+    "p": 1.3277952434895598e-05,
+    "verdict": "equivalentes dentro del margen"
+   }
+  }
+ },
+ "cv_2": {
+  "config": {
+   "K": 11,
+   "rounds": 22,
+   "volume": 550.0,
+   "cv": 2.0,
+   "lag": 0.0,
+   "aware": true,
+   "demand": 0.0,
+   "histories": 32,
+   "sweeps": [
+    80,
+    220
+   ],
+   "linear": false,
+   "policies": [
+    "fijos",
+    "grupos_rotan",
+    "grupos_adaptan",
+    "solo_k",
+    "sueltos_rotan",
+    "sueltos_adaptan",
+    "cuatro_cifras"
+   ],
+   "seeds": [
+    984000,
+    16
+   ],
+   "ads": 121
+  },
+  "blocks": 16,
+  "table": {
+   "fijos": {
+    "loss": 0.836725267569457,
+    "interval": [
+     0.815265985549082,
+     0.8581493833730536
+    ],
+    "hit": 0.060546875
+   },
+   "grupos_rotan": {
+    "loss": 0.003188402293299364,
+    "interval": [
+     0.001848498515783334,
+     0.004636736956175356
+    ],
+    "hit": 0.92578125
+   },
+   "grupos_adaptan": {
+    "loss": 0.030122480444824254,
+    "interval": [
+     0.02200478701029467,
+     0.038703792470780304
+    ],
+    "hit": 0.859375
+   },
+   "solo_k": {
+    "loss": 0.5691595312960022,
+    "interval": [
+     0.5517799479777715,
+     0.5875546490264733
+    ],
+    "hit": 0.08203125
+   },
+   "sueltos_rotan": {
+    "loss": 0.0011798656063025058,
+    "interval": [
+     0.0006613369243800477,
+     0.0017598669557135067
+    ],
+    "hit": 0.953125
+   },
+   "sueltos_adaptan": {
+    "loss": 0.0321633864263448,
+    "interval": [
+     0.023183233084635047,
+     0.04182067181064447
+    ],
+    "hit": 0.86328125
+   },
+   "cuatro_cifras": {
+    "loss": 0.0023303744938094548,
+    "interval": [
+     0.00150977881371299,
+     0.0032812655722206873
+    ],
+    "hit": 0.931640625
+   }
+  },
+  "contrasts": {
+   "sueltos_rotan - grupos_rotan": {
+    "diff": -0.002008536686996858,
+    "se": 0.0008339723628135457,
+    "interval": [
+     -0.0036395600095512023,
+     -0.0004709292934511914
+    ],
+    "blocks": 16,
+    "p": 0.029339214231279855,
+    "verdict": "equivalentes dentro del margen"
+   },
+   "grupos_rotan - fijos": {
+    "diff": -0.8335368652761574,
+    "se": 0.011545831198727942,
+    "interval": [
+     -0.855239921437063,
+     -0.8119294631915891
+    ],
+    "blocks": 16,
+    "p": 1.7419736686555414e-20,
+    "verdict": "mejora pr\u00e1ctica"
+   },
+   "sueltos_adaptan - sueltos_rotan": {
+    "diff": 0.030983520820042295,
+    "se": 0.004881466082764312,
+    "interval": [
+     0.02212178357867402,
+     0.04052412536922626
+    ],
+    "blocks": 16,
+    "p": 1.31018506504851e-05,
+    "verdict": "empeora en la pr\u00e1ctica"
+   },
+   "sueltos_rotan - cuatro_cifras": {
+    "diff": -0.0011505088875069487,
+    "se": 0.0005634680279819838,
+    "interval": [
+     -0.0022512348860444066,
+     -0.0001305619576639098
+    ],
+    "blocks": 16,
+    "p": 0.059162226394955934,
+    "verdict": "equivalentes dentro del margen"
+   },
+   "grupos_adaptan - grupos_rotan": {
+    "diff": 0.026934078151524887,
+    "se": 0.0044039993748722465,
+    "interval": [
+     0.018699709542764415,
+     0.035314352628233465
+    ],
+    "blocks": 16,
+    "p": 1.975245130982518e-05,
+    "verdict": "diferencia estad\u00edstica sin alcanzar el margen"
+   },
+   "grupos_rotan - cuatro_cifras": {
+    "diff": 0.0008580277994899091,
+    "se": 0.0007466811118577141,
+    "interval": [
+     -0.00048443890136987204,
+     0.0023461859463189583
+    ],
+    "blocks": 16,
+    "p": 0.2684996755707676,
+    "verdict": "equivalentes dentro del margen"
+   }
+  }
+ },
+ "demanda_variable": {
+  "config": {
+   "K": 11,
+   "rounds": 22,
+   "volume": 550.0,
+   "cv": 0.3,
+   "lag": 0.0,
+   "aware": true,
+   "demand": 0.3,
+   "histories": 32,
+   "sweeps": [
+    80,
+    220
+   ],
+   "linear": false,
+   "policies": [
+    "grupos_rotan",
+    "sueltos_rotan",
+    "cuatro_cifras"
+   ],
+   "seeds": [
+    988000,
+    24
+   ],
+   "ads": 121
+  },
+  "blocks": 24,
+  "table": {
+   "grupos_rotan": {
+    "loss": 0.15632380586677277,
+    "interval": [
+     0.14872835893261438,
+     0.1641779179789458
+    ],
+    "hit": 0.24609375
+   },
+   "sueltos_rotan": {
+    "loss": 0.03435116943775016,
+    "interval": [
+     0.031494254559665466,
+     0.03728535104320671
+    ],
+    "hit": 0.59765625
+   },
+   "cuatro_cifras": {
+    "loss": 0.024200762492454887,
+    "interval": [
+     0.02094211857934404,
+     0.027603690845576023
+    ],
+    "hit": 0.6471354166666666
+   }
+  },
+  "contrasts": {
+   "sueltos_rotan - grupos_rotan": {
+    "diff": -0.12197263642902263,
+    "se": 0.004518781349669273,
+    "interval": [
+     -0.1307864019801836,
+     -0.11349706998576566
+    ],
+    "blocks": 24,
+    "p": 6.436642678958192e-19,
+    "verdict": "mejora pr\u00e1ctica"
+   },
+   "sueltos_rotan - cuatro_cifras": {
+    "diff": 0.010150406945295273,
+    "se": 0.002089509621504568,
+    "interval": [
+     0.006176971253287674,
+     0.01416610327984635
+    ],
+    "blocks": 24,
+    "p": 6.638983084163611e-05,
+    "verdict": "equivalentes dentro del margen"
+   },
+   "grupos_rotan - cuatro_cifras": {
+    "diff": 0.13212304337431793,
+    "se": 0.004656501235742121,
+    "interval": [
+     0.1232925330903864,
+     0.14133204337157362
+    ],
+    "blocks": 24,
+    "p": 2.1087856429068848e-19,
+    "verdict": "empeora en la pr\u00e1ctica"
+   }
+  }
+ },
+ "escala_real": {
+  "config": {
+   "K": 97,
+   "rounds": 12,
+   "volume": 9700.0,
+   "cv": 0.3,
+   "lag": 0.0,
+   "aware": true,
+   "demand": 0.0,
+   "histories": 8,
+   "sweeps": [
+    80,
+    220
+   ],
+   "linear": true,
+   "policies": [
+    "fijos",
+    "grupos_rotan",
+    "solo_k",
+    "sueltos_rotan",
+    "sueltos_adaptan",
+    "cuatro_cifras"
+   ],
+   "seeds": [
+    987000,
+    40
+   ],
+   "ads": 9409
+  },
+  "blocks": 40,
+  "table": {
+   "fijos": {
+    "loss": 0.591999350262992,
+    "interval": [
+     0.5809492717887911,
+     0.6025696972592688
+    ],
+    "hit": 0.0
+   },
+   "grupos_rotan": {
+    "loss": 0.5542748500401288,
+    "interval": [
+     0.5386157535286161,
+     0.5698167255692445
+    ],
+    "hit": 0.003125
+   },
+   "solo_k": {
+    "loss": 0.26751706228199595,
+    "interval": [
+     0.25807052398396574,
+     0.2771006788740758
+    ],
+    "hit": 0.00625
+   },
+   "sueltos_rotan": {
+    "loss": 0.14003818569371246,
+    "interval": [
+     0.13132408515107497,
+     0.14921954885131006
+    ],
+    "hit": 0.125
+   },
+   "sueltos_adaptan": {
+    "loss": 0.12767944362681177,
+    "interval": [
+     0.11776765923626291,
+     0.13758953401625962
+    ],
+    "hit": 0.13125
+   },
+   "cuatro_cifras": {
+    "loss": 0.16707473904543474,
+    "interval": [
+     0.15442852076082578,
+     0.17970693319452605
+    ],
+    "hit": 0.140625
+   }
+  },
+  "contrasts": {
+   "sueltos_rotan - grupos_rotan": {
+    "diff": -0.41423666434641626,
+    "se": 0.00940025899005835,
+    "interval": [
+     -0.4327117253693648,
+     -0.39575376814341495
+    ],
+    "blocks": 40,
+    "p": 6.99600114097278e-35,
+    "verdict": "mejora pr\u00e1ctica"
+   },
+   "grupos_rotan - fijos": {
+    "diff": -0.037724500222863167,
+    "se": 0.010068550472148673,
+    "interval": [
+     -0.057379058044899275,
+     -0.018300043798359162
+    ],
+    "blocks": 40,
+    "p": 0.000579150777614131,
+    "verdict": "diferencia estad\u00edstica sin alcanzar el margen"
+   },
+   "sueltos_adaptan - sueltos_rotan": {
+    "diff": -0.012358742066900718,
+    "se": 0.006796791844607099,
+    "interval": [
+     -0.025654681920385124,
+     0.0007352820596440115
+    ],
+    "blocks": 40,
+    "p": 0.07670166642388096,
+    "verdict": "no concluyente"
+   },
+   "sueltos_rotan - cuatro_cifras": {
+    "diff": -0.02703655335172226,
+    "se": 0.006774701998730673,
+    "interval": [
+     -0.04044005603704643,
+     -0.014038305742096146
+    ],
+    "blocks": 40,
+    "p": 0.00028148329984473705,
+    "verdict": "diferencia estad\u00edstica sin alcanzar el margen"
+   },
+   "grupos_rotan - cuatro_cifras": {
+    "diff": 0.38720011099469404,
+    "se": 0.009860162300581744,
+    "interval": [
+     0.3677368623027216,
+     0.4060713650378045
+    ],
+    "blocks": 40,
+    "p": 5.6887611665426156e-33,
+    "verdict": "empeora en la pr\u00e1ctica"
+   }
+  }
+ },
+ "referencia": {
+  "config": {
+   "K": 11,
+   "rounds": 22,
+   "volume": 550.0,
+   "cv": 0.3,
+   "lag": 0.0,
+   "aware": true,
+   "demand": 0.0,
+   "histories": 32,
+   "sweeps": [
+    80,
+    220
+   ],
+   "linear": false,
+   "policies": [
+    "fijos",
+    "grupos_rotan",
+    "grupos_adaptan",
+    "solo_k",
+    "sueltos_rotan",
+    "sueltos_adaptan",
+    "cuatro_cifras"
+   ],
+   "seeds": [
+    980000,
+    100
+   ],
+   "ads": 121
+  },
+  "blocks": 100,
+  "table": {
+   "fijos": {
+    "loss": 0.4143820682055135,
+    "interval": [
+     0.40845984015445924,
+     0.4201640361358882
+    ],
+    "hit": 0.021875
+   },
+   "grupos_rotan": {
+    "loss": 0.1452085456296853,
+    "interval": [
+     0.14054709928033318,
+     0.14999230060229446
+    ],
+    "hit": 0.26625
+   },
+   "grupos_adaptan": {
+    "loss": 0.08050374087570972,
+    "interval": [
+     0.07703169957665569,
+     0.08393334994135135
+    ],
+    "hit": 0.399375
+   },
+   "solo_k": {
+    "loss": 0.21563377426225208,
+    "interval": [
+     0.21147423448194613,
+     0.21967096559148644
+    ],
+    "hit": 0.0871875
+   },
+   "sueltos_rotan": {
+    "loss": 0.024633187395369825,
+    "interval": [
+     0.023019969708401103,
+     0.026296496733872885
+    ],
+    "hit": 0.6415625
+   },
+   "sueltos_adaptan": {
+    "loss": 0.015782995088702834,
+    "interval": [
+     0.014382806032536529,
+     0.01726002980087835
+    ],
+    "hit": 0.7465625
+   },
+   "cuatro_cifras": {
+    "loss": 0.025706260188882064,
+    "interval": [
+     0.02417151437570478,
+     0.027231537295380297
+    ],
+    "hit": 0.6284375
+   }
+  },
+  "contrasts": {
+   "sueltos_rotan - grupos_rotan": {
+    "diff": -0.12057535823431546,
+    "se": 0.0024637043919025345,
+    "interval": [
+     -0.12541917340573439,
+     -0.11581593489228634
+    ],
+    "blocks": 100,
+    "p": 3.5283794992168458e-71,
+    "verdict": "mejora pr\u00e1ctica",
+    "primary": true
+   },
+   "grupos_rotan - fijos": {
+    "diff": -0.2691735225758282,
+    "se": 0.0037226094911081775,
+    "interval": [
+     -0.27648444679861517,
+     -0.2618630199853895
+    ],
+    "blocks": 100,
+    "p": 1.692029477609489e-87,
+    "verdict": "mejora pr\u00e1ctica",
+    "p_holm": 6.768117910437956e-87
+   },
+   "sueltos_adaptan - sueltos_rotan": {
+    "diff": -0.00885019230666699,
+    "se": 0.0010394536032722849,
+    "interval": [
+     -0.010878614846703502,
+     -0.006783878514795485
+    ],
+    "blocks": 100,
+    "p": 1.8753193369427944e-13,
+    "verdict": "equivalentes dentro del margen",
+    "p_holm": 3.750638673885589e-13
+   },
+   "sueltos_rotan - cuatro_cifras": {
+    "diff": -0.0010730727935122357,
+    "se": 0.0011334446585776247,
+    "interval": [
+     -0.00327603593276752,
+     0.001142055573040849
+    ],
+    "blocks": 100,
+    "p": 0.3460784708211761,
+    "verdict": "equivalentes dentro del margen",
+    "p_holm": 0.3460784708211761
+   },
+   "grupos_adaptan - grupos_rotan": {
+    "diff": -0.06470480475397558,
+    "se": 0.002730136421901108,
+    "interval": [
+     -0.07004345711244891,
+     -0.059425815795892505
+    ],
+    "blocks": 100,
+    "p": 1.3528588997070269e-42,
+    "verdict": "mejora pr\u00e1ctica",
+    "p_holm": 4.0585766991210804e-42
+   },
+   "grupos_rotan - cuatro_cifras": {
+    "diff": 0.11950228544080321,
+    "se": 0.002598783103965738,
+    "interval": [
+     0.1144677618893319,
+     0.12457628730482391
+    ],
+    "blocks": 100,
+    "p": 1.303303481928839e-68,
+    "verdict": "empeora en la pr\u00e1ctica"
+   }
+  }
+ },
+ "retraso_conocido": {
+  "config": {
+   "K": 11,
+   "rounds": 22,
+   "volume": 550.0,
+   "cv": 0.3,
+   "lag": 0.25,
+   "aware": true,
+   "demand": 0.0,
+   "histories": 32,
+   "sweeps": [
+    80,
+    220
+   ],
+   "linear": false,
+   "policies": [
+    "grupos_rotan",
+    "sueltos_rotan"
+   ],
+   "seeds": [
+    986000,
+    16
+   ],
+   "ads": 121
+  },
+  "blocks": 16,
+  "table": {
+   "grupos_rotan": {
+    "loss": 0.20104488586429903,
+    "interval": [
+     0.19264002639902514,
+     0.2095291865880192
+    ],
+    "hit": 0.18359375
+   },
+   "sueltos_rotan": {
+    "loss": 0.03695288650175491,
+    "interval": [
+     0.032243964984192956,
+     0.041049751880491134
+    ],
+    "hit": 0.572265625
+   }
+  },
+  "contrasts": {
+   "sueltos_rotan - grupos_rotan": {
+    "diff": -0.16409199936254415,
+    "se": 0.005305487815287226,
+    "interval": [
+     -0.1745867097954475,
+     -0.15456868492645118
+    ],
+    "blocks": 16,
+    "p": 5.299248957292861e-15,
+    "verdict": "mejora pr\u00e1ctica"
+   }
+  }
+ },
+ "retraso_ignorado": {
+  "config": {
+   "K": 11,
+   "rounds": 22,
+   "volume": 550.0,
+   "cv": 0.3,
+   "lag": 0.25,
+   "aware": false,
+   "demand": 0.0,
+   "histories": 32,
+   "sweeps": [
+    80,
+    220
+   ],
+   "linear": false,
+   "policies": [
+    "grupos_rotan",
+    "sueltos_rotan"
+   ],
+   "seeds": [
+    986000,
+    16
+   ],
+   "ads": 121
+  },
+  "blocks": 16,
+  "table": {
+   "grupos_rotan": {
+    "loss": 0.21263714692772723,
+    "interval": [
+     0.20001127880401776,
+     0.22564126251849484
+    ],
+    "hit": 0.16015625
+   },
+   "sueltos_rotan": {
+    "loss": 0.05091937340054586,
+    "interval": [
+     0.04668909677599245,
+     0.055353609349066836
+    ],
+    "hit": 0.513671875
+   }
+  },
+  "contrasts": {
+   "sueltos_rotan - grupos_rotan": {
+    "diff": -0.16171777352718136,
+    "se": 0.0071252045137442065,
+    "interval": [
+     -0.17547247872943497,
+     -0.14858901677886494
+    ],
+    "blocks": 16,
+    "p": 5.011186663294537e-13,
+    "verdict": "mejora pr\u00e1ctica"
+   }
+  }
+ },
+ "volumen_bajo": {
+  "config": {
+   "K": 11,
+   "rounds": 22,
+   "volume": 137.5,
+   "cv": 0.3,
+   "lag": 0.0,
+   "aware": true,
+   "demand": 0.0,
+   "histories": 32,
+   "sweeps": [
+    80,
+    220
+   ],
+   "linear": false,
+   "policies": [
+    "fijos",
+    "grupos_rotan",
+    "grupos_adaptan",
+    "solo_k",
+    "sueltos_rotan",
+    "sueltos_adaptan",
+    "cuatro_cifras"
+   ],
+   "seeds": [
+    985000,
+    16
+   ],
+   "ads": 121
+  },
+  "blocks": 16,
+  "table": {
+   "fijos": {
+    "loss": 0.42291643506610976,
+    "interval": [
+     0.4077192814396695,
+     0.4376413535365089
+    ],
+    "hit": 0.01953125
+   },
+   "grupos_rotan": {
+    "loss": 0.27579328629591127,
+    "interval": [
+     0.2608287623409402,
+     0.2896458004215648
+    ],
+    "hit": 0.11328125
+   },
+   "grupos_adaptan": {
+    "loss": 0.21608217282048398,
+    "interval": [
+     0.20071991997688554,
+     0.23113953410850935
+    ],
+    "hit": 0.140625
+   },
+   "solo_k": {
+    "loss": 0.21374237793954964,
+    "interval": [
+     0.20163725365103002,
+     0.22702623804500358
+    ],
+    "hit": 0.087890625
+   },
+   "sueltos_rotan": {
+    "loss": 0.0806804450005095,
+    "interval": [
+     0.07277882697364609,
+     0.08961629029748512
+    ],
+    "hit": 0.39453125
+   },
+   "sueltos_adaptan": {
+    "loss": 0.03165065177808303,
+    "interval": [
+     0.026678105627897988,
+     0.03632146647171213
+    ],
+    "hit": 0.587890625
+   },
+   "cuatro_cifras": {
+    "loss": 0.08182907368112136,
+    "interval": [
+     0.07668244146890883,
+     0.08704925232692445
+    ],
+    "hit": 0.41015625
+   }
+  },
+  "contrasts": {
+   "sueltos_rotan - grupos_rotan": {
+    "diff": -0.1951128412954018,
+    "se": 0.007998809324929307,
+    "interval": [
+     -0.21022379809118344,
+     -0.17975577142335974
+    ],
+    "blocks": 16,
+    "p": 1.7462522882244627e-13,
+    "verdict": "mejora pr\u00e1ctica"
+   },
+   "grupos_rotan - fijos": {
+    "diff": -0.1471231487701985,
+    "se": 0.008973970792711622,
+    "interval": [
+     -0.1643583499347521,
+     -0.13023151487126888
+    ],
+    "blocks": 16,
+    "p": 5.5003400643334554e-11,
+    "verdict": "mejora pr\u00e1ctica"
+   },
+   "sueltos_adaptan - sueltos_rotan": {
+    "diff": -0.04902979322242647,
+    "se": 0.005799998787090928,
+    "interval": [
+     -0.06075599828113534,
+     -0.03889034850941857
+    ],
+    "blocks": 16,
+    "p": 4.3388563460301294e-07,
+    "verdict": "mejora pr\u00e1ctica"
+   },
+   "sueltos_rotan - cuatro_cifras": {
+    "diff": -0.001148628680611846,
+    "se": 0.005339348193462575,
+    "interval": [
+     -0.011415223134532762,
+     0.008817269700510465
+    ],
+    "blocks": 16,
+    "p": 0.8325672220668916,
+    "verdict": "equivalentes dentro del margen"
+   },
+   "grupos_adaptan - grupos_rotan": {
+    "diff": -0.05971111347542729,
+    "se": 0.011117352485790448,
+    "interval": [
+     -0.08096068438119629,
+     -0.03865226929476042
+    ],
+    "blocks": 16,
+    "p": 7.783826791609092e-05,
+    "verdict": "mejora pr\u00e1ctica"
+   },
+   "grupos_rotan - cuatro_cifras": {
+    "diff": 0.19396421261478994,
+    "se": 0.009381186091821191,
+    "interval": [
+     0.17542477523420053,
+     0.2110475465248594
+    ],
+    "blocks": 16,
+    "p": 1.9482901921607153e-12,
+    "verdict": "empeora en la pr\u00e1ctica"
+   }
+  }
+ }
+}

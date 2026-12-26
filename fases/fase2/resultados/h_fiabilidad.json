@@ -1,0 +1,80 @@
+{
+ "identity_worst_error": 2.4424906541753444e-15,
+ "crossover": {
+  "1": {
+   "slope_visible": 3.0000009255570457,
+   "predicted_visible": 3,
+   "slope_hidden": 3.999708697152742,
+   "predicted_hidden": 4
+  },
+  "2": {
+   "slope_visible": 4.000040508979808,
+   "predicted_visible": 4,
+   "slope_hidden": 5.99961967257825,
+   "predicted_hidden": 6
+  },
+  "3": {
+   "slope_visible": 5.001348483482677,
+   "predicted_visible": 5,
+   "slope_hidden": 6.003634614375119,
+   "predicted_hidden": 6
+  },
+  "4": {
+   "slope_visible": 5.999916608852379,
+   "predicted_visible": 6,
+   "slope_hidden": 5.999029129122147,
+   "predicted_hidden": 6
+  },
+  "5": {
+   "slope_visible": 6.131978997540825,
+   "predicted_visible": 6,
+   "slope_hidden": 5.99902682031964,
+   "predicted_hidden": 6
+  }
+ },
+ "miscalibration": {
+  "eps": 0.3,
+  "kappa": 0.17933030177759407,
+  "rounds": 150,
+  "histories": 4000,
+  "decoders": {
+   "calibrated": {
+    "kappa_effective": 0.1793303017775941,
+    "moment_rule_hit": 0.95325,
+    "bayes_rule_hit": 0.959,
+    "mean_reported_confidence": 0.9595874385462002
+   },
+   "overconfident": {
+    "kappa_effective": 0.1665943870014771,
+    "moment_rule_hit": 0.9455,
+    "bayes_rule_hit": 0.95,
+    "mean_reported_confidence": 0.9726433687255606
+   },
+   "ignored": {
+    "kappa_effective": 0.09000000000000002,
+    "moment_rule_hit": 0.87725,
+    "bayes_rule_hit": 0.894,
+    "mean_reported_confidence": 0.8951912722226395
+   },
+   "inverted": {
+    "kappa_effective": 0.004364062157654588,
+    "moment_rule_hit": 0.491,
+    "bayes_rule_hit": 0.4905,
+    "mean_reported_confidence": 0.8426502401741364
+   }
+  }
+ },
+ "no_gap": {
+  "probability_over_g": {
+   "0.04": 1.69115,
+   "0.02": 1.7182,
+   "0.01": 1.7232
+  },
+  "truncated_mean_inverse_square_gap": {
+   "0.1": 27.949219317039827,
+   "0.01": 335.63393996189444,
+   "0.001": 3419.605515019782
+  }
+ },
+ "seconds": 3.24
+}

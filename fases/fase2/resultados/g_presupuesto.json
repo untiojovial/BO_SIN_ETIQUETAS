@@ -1,0 +1,94 @@
+{
+ "fixed_length_m4": {
+  "value": "43/9",
+  "designs": [
+   [
+    5,
+    5,
+    5,
+    5,
+    4
+   ]
+  ],
+  "multisets": 333,
+  "one_bit_per_round": "8/3"
+ },
+ "joint_code_m4": {
+  "value": "46/9",
+  "alphabets": [
+   24,
+   24,
+   24,
+   24,
+   24,
+   2
+  ],
+  "gain_over_fixed": 0.06976744186046512,
+  "needs": "five permutations buffered before the message is written"
+ },
+ "fixed_length_m5": {
+  "value": "33/10",
+  "designs": [
+   [
+    7,
+    7,
+    7,
+    3
+   ]
+  ],
+  "one_bit_per_round": "3/2"
+ },
+ "per_round_values": {
+  "4": {
+   "1": "1/9",
+   "2": "1/3",
+   "3": "1/2",
+   "4": "7/9",
+   "5": "1",
+   "6": "1",
+   "7": "1"
+  },
+  "5": {
+   "1": "1/16",
+   "2": "3/16",
+   "3": "3/10",
+   "4": "13/30",
+   "5": "23/40",
+   "6": "23/30",
+   "7": "1"
+  }
+ },
+ "full_label_is_best_per_log_message": {
+  "3": 0.3868528072345415,
+  "4": 0.21810429198553152,
+  "5": 0.14478295061395813,
+  "6": 0.10535350577504003
+ },
+ "soft_messages": {
+  "2": {
+   "per_bit": 1.3857882319240822,
+   "largest_probability": 0.5165451553116824,
+   "full_label_per_bit": 1.0,
+   "small_message_limit": 1.3862943611198906
+  },
+  "3": {
+   "per_bit": 0.42920090722247595,
+   "largest_probability": 0.7253206555635098,
+   "full_label_per_bit": 0.38685280723454163,
+   "small_message_limit": 0.34657359027997264
+  },
+  "4": {
+   "per_bit": 0.22942835416182705,
+   "largest_probability": 0.7953817727433325,
+   "full_label_per_bit": 0.21810429198553155,
+   "small_message_limit": 0.15403270679109896
+  },
+  "5": {
+   "per_bit": 0.14904499469598959,
+   "largest_probability": 0.8371211623526393,
+   "full_label_per_bit": 0.14478295061395813,
+   "small_message_limit": 0.08664339756999316
+  }
+ },
+ "seconds": 0.14
+}

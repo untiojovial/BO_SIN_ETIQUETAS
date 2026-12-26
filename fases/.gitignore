@@ -1,0 +1,6 @@
+__pycache__/
+# JSON regenerados: informe.json guarda su SHA-256 y la comparación hoja a hoja.
+fase1/replicas/*/*.json
+!fase1/replicas/*/informe.json
+articulo/manuscript.html
+articulo/resumen_es.html

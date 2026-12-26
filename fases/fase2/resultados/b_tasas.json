@@ -1,0 +1,82 @@
+{
+ "hermite_degrees": 9,
+ "tensor_series_error": 1.6878916059281934e-06,
+ "density_floor": {
+  "minimum_seen": -0.6883653925206916,
+  "bound": -0.6883960217434977
+ },
+ "before_repair": [
+  {
+   "delta": 0.25,
+   "chi2": 0.00013740455526844997,
+   "kl_cap": 7.199936877871634e-05,
+   "kl": 6.0267697667787824e-05,
+   "certified_floor": 36806,
+   "floor_with_numerical_kl": 43971,
+   "clt_size_of_optimal_test": 74285.0
+  },
+  {
+   "delta": 0.5,
+   "chi2": 0.008866582230712794,
+   "kl_cap": 0.005347569847832165,
+   "kl": 0.002830395679385876,
+   "certified_floor": 496,
+   "floor_with_numerical_kl": 937,
+   "clt_size_of_optimal_test": 2004.3
+  },
+  {
+   "delta": 0.75,
+   "chi2": 0.10464748074493935,
+   "kl_cap": 0.07978417646593283,
+   "kl": 0.022127824006283676,
+   "certified_floor": 34,
+   "floor_with_numerical_kl": 120,
+   "clt_size_of_optimal_test": 244.8
+  },
+  {
+   "delta": 1.0,
+   "chi2": 0.6461946549642099,
+   "kl_cap": 0.683997047647127,
+   "kl": 0.08415510873593132,
+   "certified_floor": 4,
+   "floor_with_numerical_kl": 32,
+   "clt_size_of_optimal_test": 65.6
+  }
+ ],
+ "after_repair": {
+  "errors": {
+   "13": {
+    "sum_rule": 0.059232446935772655,
+    "likelihood_ratio": 0.059975
+   },
+   "14": {
+    "sum_rule": 0.0525962525600207,
+    "likelihood_ratio": 0.0530975
+   },
+   "15": {
+    "sum_rule": 0.046766256344546515,
+    "likelihood_ratio": 0.047415
+   },
+   "16": {
+    "sum_rule": 0.0416322583317752,
+    "likelihood_ratio": 0.0418625
+   }
+  },
+  "monte_carlo_se": 0.00034,
+  "kl_per_batch": 0.3749999999999998,
+  "floor": 8
+ },
+ "hypotheses": {
+  "kl_ratio_when_the_gap_is_scaled": {
+   "1.0": 1.0,
+   "0.5": 0.01588660701532785
+  },
+  "slope_when_profiles_differ_by_delta_to_s": {
+   "0": 2.011262226394195,
+   "1": 4.027208377462046,
+   "2": 6.0034031512944885,
+   "3": 6.000564114838166
+  }
+ },
+ "seconds": 11.07
+}
