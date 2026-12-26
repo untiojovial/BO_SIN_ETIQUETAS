@@ -4,7 +4,7 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-NAMES = [p.stem for p in sorted(HERE.glob('[a-h]_*.py'))]
+NAMES = [p.stem for p in sorted(HERE.glob('[a-i]_*.py'))]
 
 
 def one(name):

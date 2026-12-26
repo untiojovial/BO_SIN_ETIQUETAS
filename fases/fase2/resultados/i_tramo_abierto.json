@@ -1,0 +1,19 @@
+{
+ "candidates": 7,
+ "k": 5,
+ "limit": 30.0,
+ "starts": 60,
+ "largest": 30.0,
+ "starts_that_reach_it": 55,
+ "size_of_best_cell": {
+  "42": 3,
+  "96": 25,
+  "66": 1,
+  "120": 13,
+  "24": 8,
+  "48": 6,
+  "32": 1,
+  "72": 3
+ },
+ "seconds": 21.59
+}

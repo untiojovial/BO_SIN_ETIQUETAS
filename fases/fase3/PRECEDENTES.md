@@ -57,6 +57,16 @@ entre rondas (43/9 y 46/9 frente a 24/9) y cuánto se traduce en pérdida al rec
 | Frazier, Powell, Dayanik. The Knowledge‑Gradient Policy for Correlated Normal Beliefs. INFORMS J. Comput. 21(4), 599–613, 2009 | definición y propiedades de KG | aquí la integral es sobre una mezcla y se suma sobre mensajes | B |
 | Fearnhead, Clifford. [On‑line inference for hidden Markov models via particle filters](https://doi.org/10.1111/1467-9868.00421). JRSS B 65(4), 887–899, 2003 | remuestreo insesgado óptimo en error cuadrático para mezclas con pesos | se usa tal cual para reducir las historias de emparejamiento | R |
 
+## Límite por respuesta (fase 6)
+
+| Trabajo | Qué contiene | Diferencia | Leído |
+|---|---|---|---|
+| Khan. [New lower bounds for the number of blocks in balanced incomplete block designs](https://arxiv.org/abs/0809.2282), 2008 | enuncia la desigualdad de Bose, b ≥ v + r − 1, para diseños resolubles | la tabla que rota es uno de esos diseños; la proposición 2 del artículo no es nueva en lo esencial | R |
+| Mukherjee, Ubaru, Murugesan, Shanmugam, Tajer. [Combinatorial Multi‑armed Bandits: Arm Selection via Group Testing](https://arxiv.org/abs/2410.10679), 2024 | pruebas por grupos para elegir conjuntos de brazos | allí la observación por brazo se conserva | R |
+
+Una búsqueda dirigida no encontró trabajos que elijan la tabla de números de SKAdNetwork con un modelo bayesiano. Es una sola
+búsqueda y no prueba que no existan.
+
 ## Combinatoria y códigos
 
 | Trabajo | Qué contiene | Diferencia | Leído |

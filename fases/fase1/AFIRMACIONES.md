@@ -68,3 +68,8 @@ ninguna conclusión, pero las acciones individuales del JSON dependen de cómo s
 | 29 | A igual número de bits, etiquetas ocasionales ganan a KG por 0,086 [0,079, 0,092] | cuatro candidatos, 24 perfiles, δ = 0,5 | — | `../fase5/resultados/ampliacion.json` | PI, exploratorio |
 | 30 | Con un 15 % de bits erróneos esa ventaja sobre la rotación desaparece | igual | — | `error_15_*.json` | PI, exploratorio |
 | 31 | La cota de tipo Delsarte no basta en más tramos para m de 9 a 11 | — | programas lineales sin certificar | — | AB |
+| 32 | Existe un sistema en uso con un límite rígido de identidad por respuesta | documentación de Apple, leída el 26 de diciembre de 2026 | — | `../fase6/CASO_REAL.md` | hecho documentado, no medido |
+| 33 | Una etiqueta de K valores por respuesta da traza K − 1 y exige (m−1)/(K−1) rondas para ver todas las diferencias | tabla pública fijada antes | artículo §7.2 | `../fase6/teoria.py` | CE, diseño resoluble clásico |
+| 34 | Con conteos de Poisson, un candidato por etiqueta alcanza la información máxima N(1−1/K) | tasas iguales, factor común desconocido | artículo §7.2 | `../fase6/teoria.py` | CE |
+| 35 | Turnar anuncios sueltos equivale al identificador completo: −0,0011 [−0,0033, 0,0011] | 121 anuncios, 11 etiquetas, demanda constante | — | `../fase6/resultados/referencia.json` | PI, contraste previo |
+| 36 | La ley se cumple también para m = 7 y k = 5 | — | búsqueda sin contraejemplo | `i_tramo_abierto.py` | AB |

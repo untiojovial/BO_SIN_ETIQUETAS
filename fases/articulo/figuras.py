@@ -218,6 +218,34 @@ def figure4():
     return out
 
 
+def figure5():
+    z = json.loads((HERE.parent/'fase6/resultados/resumen.json').read_text())
+    fig, (a, b) = plt.subplots(1, 2, figsize=(7.2, 3.4), width_ratios=[1, 1.1], layout='constrained')
+    rows = [('fijos', 'fixed groups', INK), ('solo_k', 'same 11 ads always', INK), ('grupos_rotan', 'rotating groups', BLUE),
+            ('grupos_adaptan', 'adaptive groups', INK), ('cuatro_cifras', 'full identifier', YELLOW),
+            ('sueltos_rotan', 'single ads in turns', AQUA), ('sueltos_adaptan', 'single ads, Thompson', INK)][::-1]
+    t = z['referencia']['table']
+    for i, (p, name, color) in enumerate(rows):
+        a.plot([0, t[p]['loss']], [i, i], color=GRID, lw=3, zorder=1)
+        dot(a, t[p]['loss'], i, color)
+        a.text(t[p]['loss']+.018, i, f"{t[p]['loss']:.3f}", va='center', fontsize=7.8)
+    a.set_yticks(range(len(rows)), [name for _, name, _ in rows], color=INK)
+    a.grid(axis='y', visible=False)
+    a.set(title='(a) reference setting', xlabel='loss (fraction of the best rate)', xlim=(0, .5))
+    sets = [('referencia', 'reference'), ('demanda_variable', 'varying demand'), ('volumen_bajo', 'a quarter of the volume'), ('cv_0.15', 'variation 15 %'),
+            ('cv_0.6', 'variation 60 %'), ('cv_1', 'variation 100 %'), ('cv_2', 'variation 200 %'), ('escala_real', '97 labels, 9,409 ads')][::-1]
+    for i, (k, _) in enumerate(sets):
+        for p, name, color, dy in (('grupos_rotan', 'rotating groups', BLUE, .22), ('cuatro_cifras', 'full identifier', YELLOW, 0), ('sueltos_rotan', 'single ads in turns', AQUA, -.22)):
+            v = z[k]['table'][p]
+            b.plot(v['interval'], [i+dy]*2, color=color)
+            dot(b, v['loss'], i+dy, color, label=name if i == 0 else None)
+    b.set_yticks(range(len(sets)), [name for _, name in sets], color=INK)
+    b.grid(axis='y', visible=False)
+    b.set(title='(b) by setting', xlabel='loss (fraction of the best rate)', xlim=(-.01, .62))
+    b.legend(loc='upper right', fontsize=7.6, handletextpad=.2)
+    save(fig, 'fig5_labels')
+
+
 def ties():
     """Exploratory paired contrasts between policies that end close together."""
     import analisis
@@ -231,5 +259,6 @@ if __name__ == '__main__':
     data = dict(figure1_spectrum=figure1(), figure2_slopes=figure2())
     figure3()
     data['figure4'] = figure4()
+    figure5()
     data['exploratory'] = ties()
     (OUT/'datos.json').write_text(json.dumps(data, indent=1)+'\n')

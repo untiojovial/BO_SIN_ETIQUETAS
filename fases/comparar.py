@@ -32,7 +32,7 @@ def same(a, b):
 
 def main(ref, new):
     failures = 0
-    files = [p for d in ('fase2/resultados', 'fase4/resultados', 'fase5/resultados', 'articulo/figuras')
+    files = [p for d in ('fase2/resultados', 'fase4/resultados', 'fase5/resultados', 'fase6/resultados', 'articulo/figuras')
              for p in sorted((ref/'fases'/d).glob('*.json'))]
     for p in files:
         name = p.relative_to(ref)

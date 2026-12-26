@@ -1,14 +1,19 @@
 # Informe final
 
 Qué quedó en pie, qué falta y qué medida cambiaría la conclusión. Los números tienen su cálculo en
-`fase1/AFIRMACIONES.md`, `fase2/REVISION_MATEMATICA.md` y `fase5/RESULTADOS.md`.
+`fase1/AFIRMACIONES.md`, `fase2/REVISION_MATEMATICA.md`, `fase5/RESULTADOS.md` y `fase6/RESULTADOS.md`. La última
+comprobación de todo el proyecto está en `AUDITORIA_FINAL.md`.
 
 ## Veredicto
 
 El proyecto da para un artículo de **teoría con simulaciones**. Su parte más fuerte es la ley exacta de información
 T(L), no la política adaptativa de un bit. Esa política gana a la rotación, pero gastar los mismos bits en unas
-pocas etiquetas completas gana más y es más sencillo. No hay respaldo técnico para la limitación de bits en un
-sistema real, así que no debe presentarse como solución práctica.
+pocas etiquetas completas gana más y es más sencillo.
+
+Ya hay **un sistema en uso con un límite rígido de identidad**: la atribución de anuncios de Apple, que devuelve de dos a cuatro
+cifras por respuesta (`fase6/CASO_REAL.md`). El caso no da la razón a la política de un bit. Su límite es por respuesta y, si
+se puede elegir qué anuncios se enseñan, basta con dar un número a cada uno y turnarlos. No se ha medido ningún sistema real, así
+que el método no debe presentarse como solución práctica.
 
 ## Qué sobrevivió a la refutación
 
@@ -30,6 +35,13 @@ sistema real, así que no debe presentarse como solución práctica.
 - Un caso de grado 3 ya aparece con cinco candidatos, uno menos que en el PDF.
 - Escribir juntas cinco rondas sube el reparto de 24 bits de 43/9 a 46/9.
 
+## Qué añade el caso real
+
+- Con 11 números para 121 anuncios, turnar anuncios sueltos pierde lo mismo que el identificador completo: −0,0011 [−0,0033, 0,0011].
+- Si todos los anuncios deben seguir en el aire, rotar los grupos mejora mucho a dejarlos fijos: −0,2692 [−0,2765, −0,2619].
+- Son simulaciones del límite publicado. La red puede cambiar la tabla de números, pero Apple tarda días en responder y el
+  número de cifras depende del volumen, algo que no se modela.
+
 ## Qué no salió
 
 - **El criterio de la página 31 no se cumplió con sus 40 bloques**, por segunda vez: límite superior −0,0173, con un
@@ -41,7 +53,8 @@ sistema real, así que no debe presentarse como solución práctica.
 
 ## Hipótesis que faltan o pesan
 
-1. Un **límite real de bits por ronda**. Es la hipótesis de la que depende el interés práctico.
+1. Un **límite real de bits por lote**. El caso encontrado limita la identidad de cada respuesta, que es otro problema. Del
+   límite por lote sigue dependiendo el interés práctico de elegir un bit.
 2. Emplazamiento uniforme e independiente de los valores.
 3. El resultado principal conoce el conjunto de valores. Se probó otra población, con el mismo signo.
 4. T(L) mide información en el empate, no pérdida. En la simulación ambas ordenan igual las políticas, pero no hay
@@ -52,7 +65,8 @@ sistema real, así que no debe presentarse como solución práctica.
 
 | Medida | Si sale así | Entonces |
 |---|---|---|
-| Bits de identidad que admite por ronda un registrador real | menos de log₂ m! | el problema de un bit es práctico y elegir la pregunta interesa |
+| Bits de identidad que admite por lote un registrador real | menos de log₂ m! | el problema de un bit es práctico y elegir la pregunta interesa |
+| Avisos reales de una red de anuncios con una tabla que rota | los turnos no igualan al identificador completo | la demanda, el retraso o el nivel de anonimato pesan más de lo simulado |
 | Errores por bit entre registrador y archivo | en torno al 15 % o más | conviene el bit corto frente a la etiqueta |
 | Bits para comunicar la pregunta | nulos, por ejemplo si el registrador recalcula el plan | KG no paga calendario; aun así pierde contra etiquetas ocasionales |
 | Un artículo previo con T(L), en esquemas de asociación o cuantización | existe | la parte teórica pasa a ser una aplicación |
@@ -67,7 +81,7 @@ principal es un resultado equivalente escrito en otro vocabulario.
 
 ## Qué no se ha hecho
 
-- Ninguna medida física ni prueba con un aparato.
+- Ninguna medida física ni prueba con un aparato, y ningún dato de una cuenta publicitaria.
 - Ninguna revisión por otra persona. La auditoría la hizo el mismo asistente que escribió el código, por vías
   separadas, y no equivale a una revisión externa.
 - Nada se ha enviado ni publicado, y no se ha modificado AxisForge3D.

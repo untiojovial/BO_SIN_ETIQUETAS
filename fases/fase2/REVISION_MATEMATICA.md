@@ -152,6 +152,10 @@ Luego **T(L) = 1 + (L−5)/15 para 5 ≤ L ≤ 20 con cinco candidatos**.
 dan la ley con diferencia 1e-16. Una búsqueda local para m = 5 y L de 6 a 19, que nunca supera la ley y la iguala
 en L de 6 a 10. Las trazas exactas de 193 construcciones.
 
+**Búsqueda en el tramo abierto (`i_tramo_abierto.py`).** Para m = 7 y k = 5 basta con que toda celda cumpla ‖Σ P‖²/|C| − 2,75·|C| ≤ 30.
+Un recocido con 60 arranques sobre celdas de 24 a 120 elementos llega a 30 en 55 de ellos y nunca lo supera. Apunta a que la ley
+también vale ahí y a que lo mejorable es la cota superior, pero no lo demuestra.
+
 **Aviso.** Los coeficientes de ψ para k = 4 no siguen un patrón que haya sabido extender a todo m.
 
 ## F. Certificados 1 055 839 y 21 (`f_certificados.py`)

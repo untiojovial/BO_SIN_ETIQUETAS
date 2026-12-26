@@ -63,4 +63,9 @@ un anuncio. La respuesta llega antes de la ronda siguiente salvo en las condicio
 
 ## Desviaciones
 
-Se anotan aquí después de ejecutar.
+Población, semillas, políticas, contrastes, margen e intervalos no cambiaron. Después de ver los resultados se tocó una
+sola cosa: `analisis.py` copiaba de la fase 5 una regla que solo daba nombre a las mejoras y llamaba «no concluyente» a
+una diferencia claramente positiva. Ahora la llama «empeora en la práctica». No cambia ningún número, solo ese texto.
+
+El control tenía un supuesto que no se cumple en `escala_real`: con 12 rondas los turnos solo enseñan 1 164 de los 9 409
+anuncios, así que ahí sueltos_rotan y cuatro_cifras no tienen la misma ley.

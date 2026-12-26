@@ -13,6 +13,13 @@ SECONDARY = [('grupos_rotan', 'fijos'), ('sueltos_adaptan', 'sueltos_rotan'), ('
              ('grupos_adaptan', 'grupos_rotan')]
 
 
+def verdict(c):
+    """Fase 5 only labelled improvements. A difference above zero gets the mirror label (added after the run)."""
+    lo, hi = c['interval']
+    label = base.verdict(dict(c, interval=[-hi, -lo]) if c['diff'] > 0 else c)
+    return label.replace('mejora práctica', 'empeora en la práctica') if c['diff'] > 0 else label
+
+
 def main():
     out = {}
     for path in sorted((HERE/'resultados').glob('*.json')):
@@ -26,7 +33,7 @@ def main():
         for a, b in [PRIMARY]+SECONDARY+[('grupos_rotan', 'cuatro_cifras')]:
             if a in loss and b in loss:
                 c = base.contrast(loss[a], loss[b], seed=SEED)
-                pairs[f'{a} - {b}'] = dict(c, verdict=base.verdict(c))
+                pairs[f'{a} - {b}'] = dict(c, verdict=verdict(c))
         out[path.stem] = dict(config=x['config'], blocks=len(next(iter(loss.values()))), table=table, contrasts=pairs)
     # Holm over the four secondary contrasts of the reference study only.
     ref = out['referencia']['contrasts']

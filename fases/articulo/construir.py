@@ -7,6 +7,8 @@ load = lambda p: json.loads((HERE.parent/p).read_text())
 R, C = load('fase5/resultados/resumen.json'), load('fase4/resultados/calibracion.json')
 E, F = load('fase2/resultados/e_tramos.json'), load('fase2/resultados/f_certificados.json')
 G, B = load('fase2/resultados/g_presupuesto.json'), load('fase2/resultados/b_tasas.json')
+Z = load('fase6/resultados/resumen.json')
+W, E7 = load('fase6/resultados/teoria.json'), load('fase2/resultados/i_tramo_abierto.json')
 DIRECTED = load('fase2/resultados/d_bit_dirigido.json')
 FIG = json.loads((HERE/'figuras/datos.json').read_text())
 NAMES = {'ninguna': 'no message', 'bit_azar': 'random bit', 'parejas': 'cyclic pairs', 'rotacion': 'rotation',
@@ -15,6 +17,10 @@ NAMES = {'ninguna': 'no message', 'bit_azar': 'random bit', 'parejas': 'cyclic p
          'completas': 'full labels, always'}
 FUNCTIONS = {'branin': 'Branin', 'camel6': 'six-hump camel', 'rosenbrock': 'Rosenbrock', 'himmelblau': 'Himmelblau',
              'styblinski': 'Styblinski–Tang', 'ackley': 'Ackley', 'booth': 'Booth', 'mccormick': 'McCormick'}
+ADS = [('fijos', 'all', 'fixed groups'), ('grupos_rotan', 'all', 'rotating groups (affine plane)'),
+       ('grupos_adaptan', 'all', 'ten ads alone, chosen by the model; the rest share one label'), ('solo_k', '11, always the same', 'one per ad'),
+       ('sueltos_rotan', '11, in turns', 'one per ad'), ('sueltos_adaptan', '11, Thompson sampling', 'one per ad'),
+       ('cuatro_cifras', 'all', 'full identifier, no limit')]
 lit, big = R['literal']['primary'], R['ampliacion']['primary']
 S, X, TIES = R['ampliacion']['secondary'], R['axisforge'], FIG['exploratory']
 
@@ -83,6 +89,16 @@ def table_secondary():
     return '| Contrast | difference, 95 % interval |\n|:-----|:---|\n'+'\n'.join(rows)
 
 
+def zc(study, a, b):
+    return Z[study]['contrasts'][f'{a} - {b}']
+
+
+def table_ads():
+    t = Z['referencia']['table']
+    rows = [f"| {air} | {label} | {f(t[p]['loss'])} {interval(t[p]['interval'], 4)} | {pc(t[p]['hit'])} |" for p, air, label in ADS]
+    return '| Ads on the air | Labels | loss, 95 % interval | best found |\n|:----|:------|:----|--:|\n'+'\n'.join(rows)
+
+
 def check_constants(text):
     """Constants typed by hand must appear in the text and agree with the audit files."""
     from fractions import Fraction as Q
@@ -106,6 +122,10 @@ def check_constants(text):
         'all 203 partitions': E['all_partitions_m3']['set_partitions'] == 203,
         '$2^{24}$ cells': E['all_subsets_m4']['cells'] == 2**24,
         'when $m\\le6$': all(E['closed'][str(m)] for m in range(3, 7)) and not E['closed']['7'],
+        '1,000 ads need at least 11 tables and 10,000 ads need 101': [(v['candidates'], v['labels'], v['rounds_to_see_every_contrast']) for v in W['deployed']] == [(1000, 100, 11), (10000, 100, 101)],
+        'its trace is $K-1$': all(int(v['trace']) == len(v['sizes'])-1 for v in W['response_labels']),
+        'reach both limits': all(Q(v['eigenvalue']) == Q(v['labels']-1, v['candidates']-1) and v['rounds'] == v['labels']+1 for v in W['planes']),
+        'keeps the fraction $K/m$': all(Q(v['shared']) == Q(v['one_per_label'])*Q(v['labels'], v['candidates']) and Q(v['one_per_label']) == 1-Q(1, v['labels']) for v in W['exposure']),
         '3\\le m\\le12$': [v['m'] for v in DIRECTED['staircases']] == list(range(3, 13)) and all(v['ratio'] < 1 for v in DIRECTED['staircases'])}
     bad = [k for k, ok in facts.items() if not ok or k not in text]
     if bad:
